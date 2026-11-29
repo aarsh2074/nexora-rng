@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Nexora RNG — The Ascension Update v2.1.2</title><style>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Nexora RNG v2.1.7</title><style>
 :root{color-scheme:dark;--ink:#e9edff;--muted:#9ba6c9;--line:#ffffff1c}*{box-sizing:border-box}body{margin:0;background:#080b1b;color:var(--ink);font-family:Inter,system-ui,Segoe UI,sans-serif;min-height:100vh;overflow-x:hidden}canvas#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}.shell{max-width:1220px;margin:auto;padding:22px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.06em;font-size:20px}.brand span{color:#bda5ff}button,select{font:inherit}button{border:1px solid #ffffff24;background:#ffffff12;color:var(--ink);border-radius:13px;padding:11px 16px;cursor:pointer;transition:.15s}button:hover{background:#ffffff25;transform:translateY(-1px)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}.primary{background:linear-gradient(110deg,#6f55f9,#a454e6);border:0;font-weight:850;box-shadow:0 9px 32px #7456f844}.primary:hover{background:linear-gradient(110deg,#846cff,#bd69fb)}.pill{border:1px solid var(--line);background:#11162fba;border-radius:999px;padding:8px 13px;font-size:13px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(290px,1fr);gap:18px;margin-top:22px}.panel{background:linear-gradient(135deg,#151a36ed,#101429e8);border:1px solid var(--line);border-radius:24px;box-shadow:0 20px 80px #0004;overflow:hidden}.arena{padding:24px;min-height:550px;position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:space-between}.eyebrow{letter-spacing:.23em;text-transform:uppercase;font-size:11px;color:#a9a3e9;font-weight:800}.arena h1{font-size:clamp(28px,4vw,48px);margin:6px 0 0}.orbit{position:relative;width:min(350px,82vw);height:320px;display:grid;place-items:center;isolation:isolate}.ring{position:absolute;border-radius:50%;border:1px solid #b4a2ff3a;box-shadow:0 0 40px #7757fa18 inset;animation:spin 22s linear infinite}.ring.one{width:285px;height:285px;border-style:dashed}.ring.two{width:230px;height:230px;animation-direction:reverse;animation-duration:14s}.core{height:160px;width:160px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 38% 30%,#c7baff,#6c4bd4 40%,#211544 75%);box-shadow:0 0 42px #8262ff9c,0 0 95px #7558ff55,inset 0 0 32px #e2d4ff66;position:relative;z-index:2;font-size:74px;transition:background .3s,box-shadow .3s;user-select:none}.core.rolling{animation:pulse .28s ease-in-out infinite alternate}.result{min-height:70px}.resultName{font-size:29px;font-weight:950;letter-spacing:.02em;text-shadow:0 0 22px currentColor}.chance{color:#c2c8e3;font-size:14px;margin-top:5px}.actions{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.roll{font-size:18px;min-width:175px;padding:15px 20px}.small{font-size:12px}.side{padding:20px;display:flex;flex-direction:column;gap:17px}.statGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{padding:13px 7px;text-align:center;background:#ffffff09;border:1px solid #ffffff12;border-radius:14px}.stat strong{display:block;font-size:22px}.stat span{font-size:11px;color:var(--muted)}h2{font-size:16px;margin:0 0 12px}.inventory{overflow:auto;max-height:330px;display:grid;gap:8px}.item{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #ffffff16;background:#ffffff09;padding:11px;border-radius:13px}.item b{font-size:14px}.item small{display:block;color:var(--muted);margin-top:3px}.item button{padding:7px 10px;font-size:12px}.log{max-height:160px;overflow:auto;font-size:12px;color:#adb7d8}.log div{padding:5px 0;border-bottom:1px solid #ffffff0d}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.switch.on{border-color:#ab91ff;background:#6d53b849}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,30px);opacity:0;background:#272247;border:1px solid #b39bff66;border-radius:16px;padding:14px 20px;pointer-events:none;transition:.25s;z-index:10;text-align:center;max-width:90vw}.toast.show{opacity:1;transform:translate(-50%,0)}.footer{font-size:12px;color:#8390b6;text-align:center;padding:24px}.spark{position:absolute;width:5px;height:5px;border-radius:50%;pointer-events:none;animation:burst .85s ease-out forwards;z-index:5}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{transform:scale(1.08);filter:brightness(1.4)}}@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.1);opacity:0}}@media(max-width:800px){.grid{grid-template-columns:1fr}.arena{min-height:520px}.shell{padding:12px}.orbit{height:285px}.side{padding:16px}}
 .expansion{padding-top:14px;border-top:1px solid #ffffff17}.realmList,.questList{display:grid;gap:7px}.realm{padding:10px 12px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff08;display:flex;align-items:center;justify-content:space-between;gap:8px}.realm.active{border-color:#a98dff;background:#7957de30}.realm small{display:block;color:#a9b3d2;margin-top:3px}.realm button{font-size:11px;padding:7px 10px}.searchAura{background:#080d24;border:1px solid #ffffff2a;border-radius:10px;padding:10px;color:white;width:100%;margin-bottom:10px}.quest{border-radius:12px;background:#ffffff0b;padding:11px;font-size:12px}.quest .progress{height:5px;border-radius:10px;background:#ffffff20;margin-top:8px;overflow:hidden}.quest .progress i{display:block;height:100%;background:linear-gradient(90deg,#7356ff,#ff8ed5)}.orbit:after{content:'';position:absolute;width:110%;height:110%;border-radius:50%;background:radial-gradient(circle,#986aff12,transparent 65%);z-index:-1;animation:pulse 4s ease-in-out infinite alternate}.core{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}.core.rolling{animation:pulse .28s ease-in-out infinite alternate}
 :root{--biome-accent:#9a81ff;--biome-panel:#27214d;--biome-dark:#080b1b;--biome-star:#d1c5ff;--reveal-color:#a88aff}
@@ -416,47 +416,43 @@ body{background:radial-gradient(ellipse at 55% 5%,#14102e 0%,#050815 49%,#02040b
 .nex-drawer-foot{flex:0 0 auto;padding:13px 19px 18px;background:#ffffff06;border-top:1px solid #ffffff15;color:#8493b5;font-size:11px}
 @media(max-width:800px){.nex-menu-toggle{top:12px;left:12px;width:40px;height:39px;font-size:22px}.game-stage>.nex-stage-intro{padding-inline:48px}}
 @media(prefers-reduced-motion:reduce){.nex-menu-drawer,.nex-menu-scrim{transition:none!important}}
-
-/* Nexora RNG — global leaderboard */
-.lb-head,.lb-toolbar,.lb-player-line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.lb-head{margin-bottom:14px}
-.lb-head h2{margin:0}
-.lb-identity-card{border:1px solid #ffffff1d;background:linear-gradient(135deg,#ffffff0e,#ffffff06);border-radius:16px;padding:14px;margin-bottom:16px}
-.lb-identity-card h3{font-size:14px;margin:0 0 8px}
-.lb-input-row{display:flex;gap:8px;align-items:center}
-.lb-input-row input{flex:1;min-width:0;margin:0}
-.lb-input-row button{white-space:nowrap}
-.lb-toolbar{margin-bottom:12px}
-.lb-toolbar select{max-width:230px;width:100%;padding:10px;background:#0b1028;color:var(--ink);border:1px solid #ffffff28;border-radius:10px}
-.lb-list{display:grid;gap:8px}
-.lb-row{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px;border:1px solid #ffffff18;background:#ffffff09;border-radius:13px;min-width:0}
-.lb-rank{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#ffffff12;font-weight:900;color:#d7caff}
-.lb-name{font-weight:850;overflow-wrap:anywhere}
-.lb-sub{font-size:11px;color:var(--muted);margin-top:3px}
-.lb-score{text-align:right;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
-.lb-empty{padding:18px;border:1px dashed #ffffff2b;border-radius:13px;text-align:center;color:var(--muted);font-size:13px}
-.lb-message{min-height:18px;margin:8px 0 0;color:#b9c2e4;font-size:12px}
-.lb-warning{border-left:3px solid #a88aff;padding:8px 10px;background:#ffffff08;border-radius:0 9px 9px 0;margin-top:14px}
-.lb-you{border-color:#a98dff88;background:#8160df20}
-@media(max-width:520px){.lb-input-row{display:grid;grid-template-columns:1fr}.lb-input-row button{width:100%}.lb-row{grid-template-columns:34px minmax(0,1fr) auto;padding:10px;gap:7px}.lb-rank{width:30px;height:30px}.lb-score{font-size:12px}.lb-toolbar select{max-width:none;flex:1}}
-
-</style></head><body><div id="nexMenuScrim" class="nex-menu-scrim" aria-hidden="true"></div><aside id="nexMenuDrawer" class="nex-menu-drawer" aria-label="Game navigation" aria-hidden="true"><div class="nex-drawer-head"><div><div class="nex-drawer-overline">✦ THE COSMOS AWAITS</div><div class="nex-drawer-title">NEXORA RNG</div><div class="nex-drawer-sub">Choose where to go</div></div><button id="nexMenuClose" class="nex-menu-close" type="button" aria-label="Close game menu">✕</button></div><nav aria-label="Nexora game sections" class="game-tabs"><button aria-pressed="true" class="menu-tab active" data-tab="collection" type="button"><span class="menu-tab-icon">◈</span><span>Collection</span></button><button aria-pressed="false" class="menu-tab" data-tab="shop" type="button"><span class="menu-tab-icon">✧</span><span>Shop</span></button><button aria-pressed="false" class="menu-tab" data-tab="gear" type="button"><span class="menu-tab-icon">🧤</span><span>Gear</span></button><button aria-pressed="false" class="menu-tab" data-tab="crafting" type="button"><span class="menu-tab-icon">⚒</span><span>Crafting</span></button><button aria-pressed="false" class="menu-tab" data-tab="fusion" type="button"><span class="menu-tab-icon">⚗</span><span>Fusion</span></button><button aria-pressed="false" class="menu-tab" data-tab="ascension" type="button"><span class="menu-tab-icon">✶</span><span>Ascension</span></button><button aria-pressed="false" class="menu-tab" data-tab="titles" type="button"><span class="menu-tab-icon">🏅</span><span>Titles</span></button><button aria-pressed="false" class="menu-tab" data-tab="biomes" type="button"><span class="menu-tab-icon">☄</span><span>Biomes</span></button><button aria-pressed="false" class="menu-tab" data-tab="quests" type="button"><span class="menu-tab-icon">🏆</span><span>Quests</span></button><button aria-pressed="false" class="menu-tab" data-tab="leaderboard" type="button"><span class="menu-tab-icon">🌍</span><span>Leaderboard</span></button><button aria-pressed="false" class="menu-tab" data-tab="info" type="button"><span class="menu-tab-icon">ⓘ</span><span>Info</span></button><button aria-pressed="false" class="menu-tab" data-tab="bulletin" type="button"><span class="menu-tab-icon">📣</span><span>Bulletin</span></button><button aria-pressed="false" class="menu-tab" data-tab="gallery" type="button"><span class="menu-tab-icon">🎞</span><span>Gallery</span></button><button aria-pressed="false" class="menu-tab" data-tab="settings" type="button"><span class="menu-tab-icon">⚙</span><span>Settings</span></button></nav><div class="nex-drawer-foot">✧ Discover · Craft · Ascend</div></aside><canvas id="sky"></canvas><div class="shell"><header><div class="brand">✦ NEXORA <span>RNG</span></div><span class="asc-player-title" id="ascPlayerTitle" style="display:none;margin-left:10px"></span><span class="brand-subtitle">DELUXE // REFORGED</span><div class="row"><span class="pill">✧ Luck: <b id="luck">1.00×</b></span><span class="pill">💠 Stardust: <b id="dust">0</b></span><button id="sound">🔊 Sound On</button></div></header><div class="grid"><main class="panel arena game-stage"><button id="nexMenuToggle" class="nex-menu-toggle" type="button" aria-label="Open game menu" aria-controls="nexMenuDrawer" aria-expanded="false">☰</button><div><div class="eyebrow">THE COSMOS IS YOURS</div><h1>Your next discovery awaits.</h1><p class="muted small">1,221 auras · Infinite possibilities</p></div><div class="orbit" id="orbit"><div class="ring one"></div><div class="ring two"></div><div class="core" id="core">✦</div><div class="aura-halo halo-one"></div><div class="aura-halo halo-two"></div><div class="aura-star north"></div><div class="aura-star south"></div><div class="aura-star east"></div><div class="aura-star west"></div></div><div aria-live="polite" class="result"><div class="rarity-tier" id="rarityTier">AWAITING DISCOVERY</div><div class="resultName" id="result">Ready to roll?</div><div class="chance" id="chance">Tap ROLL to discover your first aura</div></div><div><div class="actions"><button class="primary roll" id="roll">✦ ROLL</button><button class="switch" id="auto">⟳ Auto Roll: OFF</button><button class="quick-link" id="quickInventory">◈ COLLECTION</button><button class="quick-link" id="quickBiome">☄ BIOMES</button></div><p class="small muted">Space = roll · Auto roll unlocks after 10 rolls · Progress saves automatically</p></div><div class="stage-bottom-info">✧ Each roll holds a possibility. Every discovery is yours.</div><div class="gear-hud muted small" id="gearHud">No gauntlet equipped.</div></main><aside class="panel side control-center"><div class="dashboard-stats"><h2>YOUR STATS</h2><div class="statGrid"><div class="stat"><strong id="rolls">0</strong><span>Total Rolls</span></div><div class="stat"><strong id="unique">0</strong><span>Unique Auras</span></div><div class="stat"><strong id="best">—</strong><span>Rarest Odds</span></div></div></div><div class="game-tab-content"><section aria-label="Collection" class="game-pane active" id="tab-collection"><div><div class="row"><h2>YOUR COLLECTION <span class="muted" style="font-size:11px">· 1,221 total</span></h2><select class="pill" id="sort"><option value="rare">Rarest first</option><option value="count">Most owned</option></select></div><input autocomplete="off" class="searchAura" id="searchAura" placeholder="Search your auras..."/><div class="inventory" id="inventory"></div></div><div><h2>RECENT FINDS</h2><div class="log" id="log"></div></div></section><section aria-label="Global leaderboard" class="game-pane" id="tab-leaderboard">
-<div class="lb-head"><div><h2>🌍 GLOBAL LEADERBOARD</h2><p class="small muted" style="margin:5px 0 0">See how your discoveries compare with players around the world.</p></div><button id="lbRefresh" type="button">↻ Refresh</button></div>
-<div class="lb-identity-card">
- <div id="lbRegisterPanel">
-  <h3>Choose your player username</h3>
-  <p class="small muted" style="margin:0 0 10px">3–16 characters · letters, numbers and underscores. No password or email needed.</p>
-  <form id="lbRegisterForm">
-   <div class="lb-input-row"><input autocomplete="nickname" class="searchAura" id="lbUsername" maxlength="16" minlength="3" pattern="[A-Za-z0-9_]{3,16}" placeholder="e.g. StarSeeker_7" required/><button class="primary" id="lbRegisterButton" type="submit">Claim username</button></div>
-  </form>
-  <p class="lb-message" id="lbIdentityMessage" aria-live="polite">Your username is reserved when you claim it on this browser.</p>
- </div>
- <div id="lbPlayerPanel" hidden><div class="lb-player-line"><div><div class="small muted">YOUR GLOBAL PLAYER PROFILE</div><div style="font-size:18px;font-weight:900" id="lbPlayerName">—</div></div><span class="pill">✦ Username claimed</span></div><p class="lb-message" id="lbSyncMessage" aria-live="polite">Your game progress will sync to the global boards.</p></div>
-</div>
-<div class="lb-toolbar"><select id="lbCategory" aria-label="Leaderboard category"><option value="rolls">Most Total Rolls</option><option value="rarity">Rarest Aura Found</option><option value="stardust">Peak Stardust</option><option value="collection">Most Unique Auras</option></select><span class="small muted" id="lbUpdated">Not loaded yet</span></div>
-<div class="lb-list" id="lbRows" aria-live="polite"><div class="lb-empty">Open this tab and refresh to load the global rankings.</div></div>
-<p class="small muted lb-warning">Community leaderboard: scores are submitted from each player’s local save. They are not independently verified, so modified saves may affect rankings. Your public profile shows only your username and game stats.</p>
-</section><section aria-label="Shop" class="game-pane" id="tab-shop"><div><h2>STARDUST SHOP</h2><div class="item"><div><b>🍀 Luck Charm</b><small id="upgradeDesc">+0.15× permanent luck · Cost: 100</small></div><button id="upgrade">Buy</button></div><p class="small muted">Every roll earns stardust. Better luck slightly improves your chances of rare auras.</p></div><div class=""><h2>⚗️ POTIONS &amp; CRAFTING</h2><div class="item"><div><b>Lucky Elixir</b><small>2× luck for 5 minutes · 250 Stardust + 5 Ember</small></div><button id="brew">Brew</button></div><div class="small muted" id="potionStatus" style="margin-top:8px"></div></div><div class="astral-shop-expansion"><h2>✦ STARLIGHT EXCHANGE</h2><p class="small muted">Extra upgrades to complement your gauntlets and crafting. Your purchases save automatically.</p><div class="astral-shop-items" id="astralShopItems"></div></div></section><section aria-label="Gear" class="game-pane" id="tab-gear"><div><h2>🧤 GAUNTLETS</h2><p class="small muted">Forge powerful gauntlets from duplicate auras and Stardust. Equip one at a time for strong bonuses.</p><div class="forge-grid" id="gearList"></div></div></section><section aria-label="Crafting" class="game-pane" id="tab-crafting"><div><h2>⚒ FORGE &amp; CRAFTING</h2><p class="small muted">Turn duplicate auras into temporary boosts and permanent forge upgrades. Crafting should feel rewarding, not just another button.</p><div class="forge-banner muted small" id="activeForgeBuffs">No forge buffs active.</div><div class="materials-section"><h2>✧ BIOME RELICS</h2><p class="small muted">Roll in each biome to gather its special relic. Relics are bonus drops, not replacements for auras.</p><div class="material-grid" id="materialList"></div></div><div class="forge-grid" id="recipeList"></div></div></section><section aria-label="Biomes" class="game-pane" id="tab-biomes"><div class=""><h2>🌌 BIOMES</h2><p class="small muted">Change the world and boost your luck. Unlock new realms with total rolls.</p><div class="realmList" id="biomes"></div></div></section><section aria-label="Quests" class="game-pane" id="tab-quests"><div class=""><h2>🏆 QUESTS &amp; ACHIEVEMENTS · 5 PER PERIOD</h2><div aria-label="Quest reset period" class="quest-switcher" role="group"><button aria-pressed="true" class="quest-period active" data-quest-period="hourly">Hourly</button><button aria-pressed="false" class="quest-period" data-quest-period="daily">Daily</button><button aria-pressed="false" class="quest-period" data-quest-period="weekly">Weekly</button></div><p class="small muted" id="questCountdown">Loading quest timer…</p><p class="small muted">Quest progress counts only while you are actively playing with the game open. Offline rewards still grant auras and Stardust, but never advance quests.</p><div class="questList" id="quests"></div></div></section><section aria-label="Settings" class="game-pane" id="tab-settings"><div class=""><h2>⚙️ ROLL SETTINGS</h2><label class="small"><input id="fastRoll" type="checkbox"/> Fast roll animation</label><p class="small muted">Faster animation also speeds up active auto rolling. Offline simulation remains 2 rolls/second.</p><div class="settings-group"><h2>🎮 GAME PREFERENCES</h2>
+</style><style>
+/* Nexora RNG v2.1.7 · UX improvement */
+.qol-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 12px}
+.qol-filters label{min-width:0;display:flex;flex-direction:column;gap:5px;color:#aeb9d4;font-size:10px;font-weight:750;letter-spacing:.06em}
+.qol-filters select,.qol-travel select{min-width:0;max-width:100%;height:36px;padding:7px 26px 7px 9px;border-radius:10px;color:#eaf2ff;background:#101b31;border:1px solid #798cbd45;outline-offset:2px}
+.qol-filters select:focus-visible,.qol-travel select:focus-visible{outline:2px solid #bc9fff}
+.qol-count{grid-column:1/-1;color:#aab6d0}
+.qol-aura-item{gap:7px}.qol-aura-item>div:first-child{min-width:0}
+.qol-aura-actions{flex:none;display:flex;gap:5px;align-items:center}
+.qol-aura-actions button{min-width:0;padding:9px}
+.qol-aura-actions .qol-fav-btn{font-size:18px;color:#b7bfdf;min-width:36px}
+.qol-starred{border-color:#e5b85d65!important}
+.qol-starred .qol-fav-btn{color:#ffdb7b}
+.qol-showmore{display:block;width:100%;margin:12px 0;background:#33264b;border:1px solid #ae91e977;padding:12px;border-radius:12px}
+.qol-travel{display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0 0}
+.qol-travel label{font-size:10px;letter-spacing:.08em;color:#c8b9ee;font-weight:850}
+.qol-travel select{flex:1 1 145px;max-width:220px}
+.qol-travel button{font-size:11px;border:1px solid #c4aeec55;border-radius:10px;padding:10px 15px;background:#28213f;color:#f4edff}
+.qol-travel button:disabled{opacity:.4;cursor:default}
+.qol-session{margin-top:12px;padding:11px 13px;background:#12172caa;border:1px solid #9584c633;border-radius:12px}
+.qol-session-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10px;letter-spacing:.06em;color:#c7baf5}
+.qol-session-head span{color:#aab5d3;font-variant-numeric:tabular-nums}
+.qol-session-data{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:9px;font-size:10px;color:#91a2c5}
+.qol-session-data span{display:flex;flex-direction:column;gap:3px;min-width:0}
+.qol-session-data b{color:#eff1ff;font-size:13px;overflow:hidden;text-overflow:ellipsis}
+#qolQuestNotifications{position:fixed;right:16px;bottom:18px;z-index:16000;display:flex;flex-direction:column;gap:8px;max-width:min(420px,calc(100vw - 32px))}
+.qol-quest-toast{display:flex;align-items:center;gap:10px;padding:13px 14px;background:#1a1d37;border:1px solid #bdb0ff8a;border-radius:14px;box-shadow:0 10px 45px #0009;color:#f9f7ff}
+.qol-quest-toast span{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.qol-quest-toast small{font-size:11px;color:#bdb8d7}
+.qol-quest-toast button{border:1px solid #ffffff44;border-radius:8px;padding:7px 9px;background:#393054;color:#fff;white-space:nowrap;font-size:11px}
+.qol-quest-toast button:last-child{padding:6px 10px;font-size:17px;background:transparent}
+#qolRecipeFilters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:11px 0 14px}
+#qolRecipeFilters label{font-size:11px;color:#c9b8f5;font-weight:800}
+#qolRecipeFilters select{padding:9px 10px;color:#ecedff;background:#111a30;border:1px solid #9288c452;border-radius:10px}
+#qolRecipeCount{font-size:11px;color:#9aacc8}
+@media(max-width:580px){.qol-session{padding:9px}.qol-travel{gap:5px}.qol-travel select{max-width:none}.qol-filters{grid-template-columns:1fr 1fr}.qol-aura-actions button{padding:7px 6px}.qol-quest-toast{flex-wrap:wrap}}
+</style></head><body><div aria-hidden="true" class="nex-menu-scrim" id="nexMenuScrim"></div><aside aria-hidden="true" aria-label="Game navigation" class="nex-menu-drawer" id="nexMenuDrawer"><div class="nex-drawer-head"><div><div class="nex-drawer-overline">✦ THE COSMOS AWAITS</div><div class="nex-drawer-title">NEXORA RNG</div><div class="nex-drawer-sub">Choose where to go</div></div><button aria-label="Close game menu" class="nex-menu-close" id="nexMenuClose" type="button">✕</button></div><nav aria-label="Nexora game sections" class="game-tabs"><button aria-pressed="true" class="menu-tab active" data-tab="collection" type="button"><span class="menu-tab-icon">◈</span><span>Collection</span></button><button aria-pressed="false" class="menu-tab" data-tab="shop" type="button"><span class="menu-tab-icon">✧</span><span>Shop</span></button><button aria-pressed="false" class="menu-tab" data-tab="gear" type="button"><span class="menu-tab-icon">🧤</span><span>Gear</span></button><button aria-pressed="false" class="menu-tab" data-tab="crafting" type="button"><span class="menu-tab-icon">⚒</span><span>Crafting</span></button><button aria-pressed="false" class="menu-tab" data-tab="fusion" type="button"><span class="menu-tab-icon">⚗</span><span>Fusion</span></button><button aria-pressed="false" class="menu-tab" data-tab="ascension" type="button"><span class="menu-tab-icon">✶</span><span>Ascension</span></button><button aria-pressed="false" class="menu-tab" data-tab="titles" type="button"><span class="menu-tab-icon">🏅</span><span>Titles</span></button><button aria-pressed="false" class="menu-tab" data-tab="biomes" type="button"><span class="menu-tab-icon">☄</span><span>Biomes</span></button><button aria-pressed="false" class="menu-tab" data-tab="quests" type="button"><span class="menu-tab-icon">🏆</span><span>Quests</span></button><button aria-pressed="false" class="menu-tab" data-tab="info" type="button"><span class="menu-tab-icon">ⓘ</span><span>Info</span></button><button aria-pressed="false" class="menu-tab" data-tab="bulletin" type="button"><span class="menu-tab-icon">📣</span><span>Bulletin</span></button><button aria-pressed="false" class="menu-tab" data-tab="gallery" type="button"><span class="menu-tab-icon">🎞</span><span>Gallery</span></button><button aria-pressed="false" class="menu-tab" data-tab="settings" type="button"><span class="menu-tab-icon">⚙</span><span>Settings</span></button></nav><div class="nex-drawer-foot">✧ Discover · Craft · Ascend</div></aside><canvas id="sky"></canvas><div class="shell"><header><div class="brand">✦ NEXORA <span>RNG</span></div><span class="asc-player-title" id="ascPlayerTitle" style="display:none;margin-left:10px"></span><span class="brand-subtitle">DELUXE // REFORGED</span><div class="row"><span class="pill">✧ Luck: <b id="luck">1.00×</b></span><span class="pill">💠 Stardust: <b id="dust">0</b></span><button id="sound">🔊 Sound On</button></div></header><div class="grid"><main class="panel arena game-stage"><button aria-controls="nexMenuDrawer" aria-expanded="false" aria-label="Open game menu" class="nex-menu-toggle" id="nexMenuToggle" type="button">☰</button><div><div class="eyebrow">THE COSMOS IS YOURS</div><h1>Your next discovery awaits.</h1><p class="muted small">1,221 auras · Infinite possibilities</p></div><div class="orbit" id="orbit"><div class="ring one"></div><div class="ring two"></div><div class="core" id="core">✦</div><div class="aura-halo halo-one"></div><div class="aura-halo halo-two"></div><div class="aura-star north"></div><div class="aura-star south"></div><div class="aura-star east"></div><div class="aura-star west"></div></div><div aria-live="polite" class="result"><div class="rarity-tier" id="rarityTier">AWAITING DISCOVERY</div><div class="resultName" id="result">Ready to roll?</div><div class="chance" id="chance">Tap ROLL to discover your first aura</div></div><div><div class="actions"><button class="primary roll" id="roll">✦ ROLL</button><button class="switch" id="auto">⟳ Auto Roll: OFF</button><button class="quick-link" id="quickInventory">◈ COLLECTION</button><button class="quick-link" id="quickBiome">☄ BIOMES</button></div><p class="small muted">Space = roll · Auto roll unlocks after 10 rolls · Progress saves automatically</p></div><div class="stage-bottom-info">✧ Each roll holds a possibility. Every discovery is yours.</div><div class="gear-hud muted small" id="gearHud">No gauntlet equipped.</div></main><aside class="panel side control-center"><div class="dashboard-stats"><h2>YOUR STATS</h2><div class="statGrid"><div class="stat"><strong id="rolls">0</strong><span>Total Rolls</span></div><div class="stat"><strong id="unique">0</strong><span>Unique Auras</span></div><div class="stat"><strong id="best">—</strong><span>Rarest Odds</span></div></div></div><div class="game-tab-content"><section aria-label="Collection" class="game-pane active" id="tab-collection"><div><div class="row"><h2>YOUR COLLECTION <span class="muted" style="font-size:11px">· 1,221 total</span></h2><select class="pill" id="sort"><option value="rare">Rarest first</option><option value="count">Most owned</option></select></div><input autocomplete="off" class="searchAura" id="searchAura" placeholder="Search your auras..."/><div class="inventory" id="inventory"></div></div><div><h2>RECENT FINDS</h2><div class="log" id="log"></div></div></section><section aria-label="Shop" class="game-pane" id="tab-shop"><div><h2>STARDUST SHOP</h2><div class="item"><div><b>🍀 Luck Charm</b><small id="upgradeDesc">+0.15× permanent luck · Cost: 100</small></div><button id="upgrade">Buy</button></div><p class="small muted">Every roll earns stardust. Better luck slightly improves your chances of rare auras.</p></div><div class=""><h2>⚗️ POTIONS &amp; CRAFTING</h2><div class="item"><div><b>Lucky Elixir</b><small>2× luck for 5 minutes · 250 Stardust + 5 Ember</small></div><button id="brew">Brew</button></div><div class="small muted" id="potionStatus" style="margin-top:8px"></div></div><div class="astral-shop-expansion"><h2>✦ STARLIGHT EXCHANGE</h2><p class="small muted">Extra upgrades to complement your gauntlets and crafting. Your purchases save automatically.</p><div class="astral-shop-items" id="astralShopItems"></div></div></section><section aria-label="Gear" class="game-pane" id="tab-gear"><div><h2>🧤 GAUNTLETS</h2><p class="small muted">Forge powerful gauntlets from duplicate auras and Stardust. Equip one at a time for strong bonuses.</p><div class="forge-grid" id="gearList"></div></div></section><section aria-label="Crafting" class="game-pane" id="tab-crafting"><div><h2>⚒ FORGE &amp; CRAFTING</h2><p class="small muted">Turn duplicate auras into temporary boosts and permanent forge upgrades. Crafting should feel rewarding, not just another button.</p><div class="forge-banner muted small" id="activeForgeBuffs">No forge buffs active.</div><div class="materials-section"><h2>✧ BIOME RELICS</h2><p class="small muted">Roll in each biome to gather its special relic. Relics are bonus drops, not replacements for auras.</p><div class="material-grid" id="materialList"></div></div><div id="qolRecipeFilters"><label for="qolRecipeMode">Recipe filter</label><select id="qolRecipeMode"><option value="all">All recipes</option><option value="ready">Ready to craft</option><option value="missing">Missing materials</option></select><span id="qolRecipeCount"></span></div><div class="forge-grid" id="recipeList"></div></div></section><section aria-label="Biomes" class="game-pane" id="tab-biomes"><div class=""><h2>🌌 BIOMES</h2><p class="small muted">Change the world and boost your luck. Unlock new realms with total rolls.</p><div class="realmList" id="biomes"></div></div></section><section aria-label="Quests" class="game-pane" id="tab-quests"><div class=""><h2>🏆 QUESTS &amp; ACHIEVEMENTS · 5 PER PERIOD</h2><div aria-label="Quest reset period" class="quest-switcher" role="group"><button aria-pressed="true" class="quest-period active" data-quest-period="hourly">Hourly</button><button aria-pressed="false" class="quest-period" data-quest-period="daily">Daily</button><button aria-pressed="false" class="quest-period" data-quest-period="weekly">Weekly</button></div><p class="small muted" id="questCountdown">Loading quest timer…</p><p class="small muted">Quest progress counts only while you are actively playing with the game open. Offline rewards still grant auras and Stardust, but never advance quests.</p><div class="questList" id="quests"></div></div></section><section aria-label="Settings" class="game-pane" id="tab-settings"><div class=""><h2>⚙️ ROLL SETTINGS</h2><label class="small"><input id="fastRoll" type="checkbox"/> Fast roll animation</label><p class="small muted">Faster animation also speeds up active auto rolling. Offline simulation remains 2 rolls/second.</p><div class="settings-group"><h2>🎮 GAME PREFERENCES</h2>
 <label class="option-row"><span>Stop Auto Roll on rare find<small>Automatically pause when a desired rarity appears</small></span><select id="pref-autoStop"><option value="off">Never</option><option value="1000">1 in 1,000+</option><option value="100000">1 in 100,000+</option><option value="1000000">1 in 1,000,000+</option><option value="1000000000">1 in 1 billion+</option></select></label>
 <label class="option-row"><span>Full-screen rare reveals<small>Big discoveries get a cinematic splash</small></span><input checked="" id="pref-reveals" type="checkbox"/></label>
 <label class="option-row"><span>Show rarity odds<small>Display odds beneath each roll</small></span><input checked="" id="pref-odds" type="checkbox"/></label>
@@ -581,8 +577,8 @@ function beep(f=450,d=.07,kind='sine',vol=.055){if(!sound)return;try{ctx??=new (
 function toast(t){let e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>e.classList.remove('show'),2100)}
 function spark(a){let host=$('orbit');for(let i=0;i<(innerWidth<700?18:28);i++){let s=document.createElement('i'),angle=Math.random()*Math.PI*2,r=70+Math.random()*160;s.className='spark';s.style.cssText=`left:50%;top:50%;background:${a.color};box-shadow:0 0 10px ${a.glow};--x:${Math.cos(angle)*r}px;--y:${Math.sin(angle)*r}px`;host.appendChild(s);setTimeout(()=>s.remove(),850)}}
 function update(){let equipped=AURA_BY_NAME.get(state.equipped);$('rolls').textContent=fmt(state.rolls);$('dust').textContent=fmt(state.dust);$('luck').textContent=((1+state.luckLevel*.15)*(state.potionUntil>Date.now()?2:1)*(BIOMES[state.biome||'Astral']?.luck||1)).toFixed(2)+'×';$('unique').textContent=Object.keys(state.items).filter(k=>state.items[k]>0).length;$('best').textContent=state.best?'1 / '+fmt(state.best):'—';let cost=Math.floor(100*Math.pow(1.85,state.luckLevel));$('upgradeDesc').textContent=`+0.15× permanent luck · Cost: ${fmt(cost)}`;$('upgrade').disabled=state.dust<cost;
- let list=AURAS.filter(a=>state.items[a.name]>0 && a.name.toLowerCase().includes(($('searchAura')?.value||'').toLowerCase()));list.sort((a,b)=>$('sort').value==='count'?state.items[b.name]-state.items[a.name]:b.odds-a.odds);
- updateMarkupIfChanged($('inventory'),list.length?list.slice(0,180).map(a=>`<div class="item"><div><b style="color:${a.color}">${a.symbol} ${a.name}</b><small>1 in ${fmt(a.odds)} · Owned: ${fmt(state.items[a.name])}</small></div><button data-equip="${a.name}">${state.equipped===a.name?'Equipped':'Equip'}</button></div>`).join('')+(list.length>180?`<p class="muted small">Showing 180 of ${fmt(list.length)} auras. Search to narrow results.</p>`:''):'<p class="muted small">No auras yet. Your journey starts with one roll.</p>');
+
+ window.nexoraRenderInventory?.();
  updateMarkupIfChanged($('log'),state.history.slice(0,10).map(h=>`<div><span style="color:${AURA_BY_NAME.get(h)?.color}">✦ ${h}</span> discovered</div>`).join('')||'<span class="muted">Nothing found yet</span>');
  if(equipped&&!rolling){$('core').textContent=equipped.symbol;$('core').style.background=`radial-gradient(circle at 38% 30%,${equipped.color},${equipped.glow} 38%,#121127 78%)`;$('core').style.boxShadow=`0 0 45px ${equipped.glow}99,0 0 110px ${equipped.glow}55,inset 0 0 30px #ffffff55`}}
 
@@ -629,14 +625,26 @@ function playRarityEffect(a){
 }
 
 async function roll(){if(rolling)return;rolling=true;$('roll').disabled=true;$('core').classList.add('rolling');let ticks=state.fastRoll?2:(auto?5:11),delay=state.fastRoll?28:(auto?55:68);for(let i=0;i<ticks;i++){let a=AURAS[Math.floor(Math.random()*Math.min(AURAS.length,5+i%4))];$('core').textContent=a.symbol;$('result').textContent=a.name;$('result').style.color=a.color;beep(260+i*32,.035);await new Promise(r=>setTimeout(r,delay))}
- let a=pick();state.rolls++;state.dailyRolls=(state.dailyRolls||0)+1;const dustGain=5+Math.min(25,Math.floor(Math.log10(a.odds)*3));state.dust+=dustGain;recordQuestProgress(a,dustGain);state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;state.best=Math.max(state.best,a.odds);state.history.unshift(a.name);state.history=state.history.slice(0,20);$('result').textContent=a.name;$('result').style.color=a.color;$('chance').textContent='Base rarity: 1 in '+fmt(a.odds);$('core').classList.remove('rolling');$('core').textContent=a.symbol;$('core').style.background=`radial-gradient(circle at 38% 30%,${a.color},${a.glow} 38%,#121127 78%)`;$('core').style.boxShadow=`0 0 45px ${a.glow}99,0 0 110px ${a.glow}55,inset 0 0 30px #ffffff55`;if(a.odds>=80){if(state.preferences?.particles!==false)spark(a);playRarityEffect(a);beep(550,.3,'triangle');setTimeout(()=>beep(850,.32,'sine'),120);toast(`✦ RARE FIND — ${a.name} (1 in ${fmt(a.odds)})`)}else beep(560,.11);rolling=false;$('roll').disabled=false;save();update();refreshExtras();
+ let a=pick();state.rolls++;state.dailyRolls=(state.dailyRolls||0)+1;const dustGain=5+Math.min(25,Math.floor(Math.log10(a.odds)*3));state.dust+=dustGain;recordQuestProgress(a,dustGain);state.firstSeen??={};if(!state.items[a.name]&&!state.firstSeen[a.name])state.firstSeen[a.name]=Date.now();state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;state.best=Math.max(state.best,a.odds);state.history.unshift(a.name);state.history=state.history.slice(0,20);$('result').textContent=a.name;$('result').style.color=a.color;$('chance').textContent='Base rarity: 1 in '+fmt(a.odds);$('core').classList.remove('rolling');$('core').textContent=a.symbol;$('core').style.background=`radial-gradient(circle at 38% 30%,${a.color},${a.glow} 38%,#121127 78%)`;$('core').style.boxShadow=`0 0 45px ${a.glow}99,0 0 110px ${a.glow}55,inset 0 0 30px #ffffff55`;if(a.odds>=80){if(state.preferences?.particles!==false)spark(a);playRarityEffect(a);beep(550,.3,'triangle');setTimeout(()=>beep(850,.32,'sine'),120);toast(`✦ RARE FIND — ${a.name} (1 in ${fmt(a.odds)})`)}else beep(560,.11);rolling=false;$('roll').disabled=false;save();update();refreshExtras();
  if(auto&&state.preferences?.autoStop!=='off'&&a.odds>=Number(state.preferences.autoStop)){
   auto=false;state.autoEnabled=false;save();$('auto').textContent='⟳ Auto Roll: OFF';$('auto').classList.remove('on');toast('Auto Roll stopped: '+a.name);
  }
  if(auto)setTimeout(()=>{if(auto)roll()},a.odds>1000000?3150:(state.fastRoll?40:220))}
 $('roll').onclick=roll;$('auto').onclick=()=>{if(!auto&&state.rolls<10)return toast('Auto Roll unlocks after 10 rolls!');auto=!auto;state.autoEnabled=auto;state.lastSeen=Date.now();save();$('auto').textContent='⟳ Auto Roll: '+(auto?'ON':'OFF');$('auto').classList.toggle('on',auto);if(auto&&!rolling)roll()};$('sound').onclick=()=>{sound=!sound;$('sound').textContent=sound?'🔊 Sound On':'🔇 Sound Off'};
 $('upgrade').onclick=()=>{let cost=Math.floor(100*Math.pow(1.85,state.luckLevel));if(state.dust<cost)return;state.dust-=cost;state.luckLevel++;beep(780,.25);save();update();toast('Luck increased!')};
-$('inventory').onclick=e=>{let b=e.target.closest('[data-equip]');if(!b)return;state.equipped=b.dataset.equip;save();update();toast('Equipped '+state.equipped)};
+$('inventory').onclick=e=>{
+ const fav=e.target.closest('[data-fav]');
+ if(fav){
+  const name=fav.dataset.fav;
+  if(!AURA_BY_NAME.has(name)||!(state.items?.[name]>0))return;
+  state.favourites=Array.isArray(state.favourites)?state.favourites:[];
+  state.favourites=state.favourites.includes(name)?state.favourites.filter(x=>x!==name):[...state.favourites,name];
+  save();update();toast(state.favourites.includes(name)?'★ Favourite protected: '+name:'Unfavourited '+name);return;
+ }
+ const more=e.target.closest('[data-qol-more]');if(more)return;
+ const b=e.target.closest('[data-equip]');if(!b)return;
+ state.equipped=b.dataset.equip;save();update();toast('Equipped '+state.equipped);
+};
 $('sort').onchange=update;document.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!['INPUT','BUTTON','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();roll()}});
 $('export').onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='astral-rng-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 $('import').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let d=JSON.parse(await e.target.files[0].text());if(!d||!Number.isFinite(d.rolls)||typeof d.items!=='object')throw Error();if(!confirm('Replace your current save?'))return;state={...initial(),...d};auto=false;state.autoEnabled=false;state.lastSeen=Date.now();save();update();toast('Save imported')}catch{toast('Invalid save file')}};
@@ -705,7 +713,7 @@ async function catchUpOffline(){
   const found={},startDust=state.dust,oldBest=state.best;
   for(let i=0;i<count;i++){
    let a=pick();state.rolls++;state.dailyRolls=(state.dailyRolls||0)+1;const dustGain=5+Math.min(25,Math.floor(Math.log10(a.odds)*3));state.dust+=dustGain;/* Offline rewards do not advance hourly, daily, or weekly quests. */
-   state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;
+   state.firstSeen??={};if(!state.items[a.name]&&!state.firstSeen[a.name])state.firstSeen[a.name]=Date.now();state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;
    found[a.name]=(found[a.name]||0)+1;
    state.best=Math.max(state.best,a.odds);
    if(i>=count-20){state.history.unshift(a.name);state.history=state.history.slice(0,20)}
@@ -783,9 +791,14 @@ function syncQuestPeriods(){
 }
 function recordQuestProgress(a,gain){
  syncQuestPeriods();
- for(const season of Object.values(state.questSeasons)){
+ window.nexoraRecordSession?.(a,gain);
+ for(const [period,season] of Object.entries(state.questSeasons)){
+  const previous={rolls:season.rolls,dust:season.dust,rare:season.rare};
   season.rolls++;season.dust+=gain;
   if(a.odds>=80)season.rare++;
+  for(const q of QUEST_DEFS[period]||[]){
+   if(previous[q.kind]<q.goal && season[q.kind]>=q.goal)window.nexoraQuestNotify?.(period,q.name);
+  }
  }
 }
 let questView='hourly';
@@ -956,7 +969,8 @@ const RECIPES=[
 ];
 const getGauntlet=id=>GAUNTLETS.find(g=>g.id===id)||null;
 const getRecipe=id=>RECIPES.find(r=>r.id===id)||null;
-const owned=(name,count)=>name.startsWith('@')?matCount(name.slice(1))>=count:Number(state.items?.[name]||0)>=count;
+const owned=(name,count)=>name.startsWith('@')?matCount(name.slice(1))>=count:
+  Number(state.items?.[name]||0)-(Array.isArray(state.favourites)&&state.favourites.includes(name)?1:0)>=count;
 const reqMarkup=req=>req.map(([name,count])=>{const m=name.startsWith("@")?MAT_BY_ID[name.slice(1)]:null;return `<span class="req-chip ${owned(name,count)?'':'missing'}">${m?m[2]+" "+m[1]:name} × ${fmt(count)}</span>`;}).join('');
 function canAffordRecipe(obj){return state.dust>=obj.cost && obj.req.every(([n,c])=>owned(n,c));}
 function getEquippedGauntlet(){return getGauntlet(state.equippedGauntlet);}
@@ -1022,7 +1036,14 @@ function updateGearHud(){
  }
  function renderCrafting(){
   renderMaterials();
-  updateMarkupIfChanged(recipeTab, RECIPES.map(r=>{
+  const filterMode=document.getElementById('qolRecipeMode')?.value||'all';
+  const displayed=RECIPES.filter(r=>{
+   const installed=r.type==='permanent'&&state.forgePermanent?.[r.key];
+   return filterMode==='all'||filterMode==='ready'&& !installed&&canAffordRecipe(r)||filterMode==='missing'&&!installed&&!canAffordRecipe(r);
+  });
+  const resultLabel=document.getElementById('qolRecipeCount');
+  if(resultLabel)resultLabel.textContent=`${displayed.length} of ${RECIPES.length} recipes`;
+  updateMarkupIfChanged(recipeTab, displayed.map(r=>{
    const done=r.type==='permanent' && state.forgePermanent?.[r.key];
    const timer=r.type==='timed' && hasTimedBuff(r.key)?`Active · ${remainingText(state.forgeBuffs[r.key]-now())}`:(r.type==='timed'?'Ready to craft':'Permanent upgrade');
    const label=done?'Installed':hasTimedBuff(r.key)?'Extend':'Craft';
@@ -1065,7 +1086,7 @@ function updateGearHud(){
   const dustGain=Math.max(1,Math.round((5+Math.min(25,Math.floor(Math.log10(a.odds)*3)))*getDustMultiplier()));
   state.dust+=dustGain;recordQuestProgress(a,dustGain);
   materialRoll(a);
-  state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;state.best=Math.max(state.best,a.odds);
+  state.firstSeen??={};if(!state.items[a.name]&&!state.firstSeen[a.name])state.firstSeen[a.name]=Date.now();state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;state.best=Math.max(state.best,a.odds);
   state.history.unshift(a.name);state.history=state.history.slice(0,20);
   $('result').textContent=a.name;$('result').style.color=a.color;$('chance').textContent='Base rarity: 1 in '+fmt(a.odds);
   $('core').classList.remove('rolling');$('core').textContent=a.symbol;
@@ -1091,7 +1112,7 @@ function updateGearHud(){
     const dustGain=Math.max(1,Math.round((5+Math.min(25,Math.floor(Math.log10(a.odds)*3)))*getDustMultiplier()));
     state.dust+=dustGain;/* Offline rewards do not advance hourly, daily, or weekly quests. */
     materialRoll(a);
-    state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;
+    state.firstSeen??={};if(!state.items[a.name]&&!state.firstSeen[a.name])state.firstSeen[a.name]=Date.now();state.items[a.name]=(state.items[a.name]||0)+1;state.totalFinds=(state.totalFinds||0)+1;
     found[a.name]=(found[a.name]||0)+1;state.best=Math.max(state.best,a.odds);
     if(i>=count-20){state.history.unshift(a.name);state.history=state.history.slice(0,20)}
     if(resetInProgress)return;
@@ -1125,9 +1146,10 @@ function updateGearHud(){
   else state.forgePermanent[r.key]=true;
   save(); update(); refreshExtras(); playForgeReveal(r.icon,r.name,r.bonus,r.accent); toast(`${r.name} crafted!`);
  };
+ document.getElementById('qolRecipeMode').addEventListener('change',renderCrafting);
  renderGear(); renderCrafting(); updateGearHud(); save();
 })();
-</script><script id="astral-news-data" type="application/json">[{"id":"nexora-rename","date":"2026-11-27","category":"UPDATE","title":"Nexora RNG — New Name & Darker Look","body":"Astral RNG has become Nexora RNG! We have refreshed the name and subtly darkened the interface. Your existing progress, features, auras and saves stay the same.","featured":true},{"id":"v2.1","date":"2026-11-27","category":"UPDATE","title":"v2.1 — The Ascension Update","body":"New: 6 fusion-only evolved auras, a 12-node ascension skill tree, and 12 earnable achievements with equipable titles. Your previous saves, shop, cutscenes and bulletin are still supported.","featured":false},{"id":"v2.0.1","date":"2026-11-27","category":"HOTFIX","title":"v2.0.1 — Navigation & Developer Lab","body":"Info, Bulletin and Gallery are now visible in a compact tab grid. The private Developer Edition has an improved lab with instant previews for each cinematic tier.","featured":false},{"id":"v2.0","date":"2026-11-27","category":"UPDATE","title":"v2.0 — The Cinematic Update","body":"Cinematic rarity reveals, a replayable Cutscene Gallery, new Stardust Shop upgrades and custom cutscene settings. Major finds have never looked this dramatic.","featured":false},{"id":"v1.9","date":"2026-11-26","category":"UPDATE","title":"v1.9 — The Knowledge Update","body":"Two new boards have landed! The Info Board explains Stardust, relics, duplicate auras, gear, biomes, quests, and saving. The Bulletin Board is now home to our announcements and update history.","featured":false},{"id":"v1.8","date":"2026-11-26","category":"PATCH NOTES","title":"v1.8 — Biome Relics","body":"Every biome has collectible relics. New biome-based gauntlets and crafting recipes give you more reasons to explore and forge.","featured":false},{"id":"v1.7","date":"2026-11-26","category":"PATCH NOTES","title":"v1.7 — Gear & Crafting","body":"Gauntlets, crafting recipes, forge effects and animated gear reveals arrived in Nexora RNG.","featured":false},{"id":"community","date":"2026-11-26","category":"COMMUNITY","title":"The Nexora RNG Discord is here","body":"Thanks to everyone playing, grinding for rare auras and sharing feedback. Keep the suggestions and bug reports coming!","featured":false}]</script><script>
+</script><script id="astral-news-data" type="application/json">[{"id":"nexora-qol-217","date":"2026-11-28","category":"UPDATE","title":"v2.1.7 — The Quality of Life Update","body":"Better inventory filters, favourite auras with protected copies, crafting availability filters, quick biome travel, session stats, and notifications when quests are ready to claim. Offline rolls do not count toward quests. All existing saved progress is preserved.","featured":true},{"id":"nexora-rename","date":"2026-11-27","category":"UPDATE","title":"Nexora RNG — New Name & Darker Look","body":"Astral RNG has become Nexora RNG! We have refreshed the name and subtly darkened the interface. Your existing progress, features, auras and saves stay the same.","featured":false},{"id":"v2.1","date":"2026-11-27","category":"UPDATE","title":"v2.1 — The Ascension Update","body":"New: 6 fusion-only evolved auras, a 12-node ascension skill tree, and 12 earnable achievements with equipable titles. Your previous saves, shop, cutscenes and bulletin are still supported.","featured":false},{"id":"v2.0.1","date":"2026-11-27","category":"HOTFIX","title":"v2.0.1 — Navigation & Developer Lab","body":"Info, Bulletin and Gallery are now visible in a compact tab grid. The private Developer Edition has an improved lab with instant previews for each cinematic tier.","featured":false},{"id":"v2.0","date":"2026-11-27","category":"UPDATE","title":"v2.0 — The Cinematic Update","body":"Cinematic rarity reveals, a replayable Cutscene Gallery, new Stardust Shop upgrades and custom cutscene settings. Major finds have never looked this dramatic.","featured":false},{"id":"v1.9","date":"2026-11-26","category":"UPDATE","title":"v1.9 — The Knowledge Update","body":"Two new boards have landed! The Info Board explains Stardust, relics, duplicate auras, gear, biomes, quests, and saving. The Bulletin Board is now home to our announcements and update history.","featured":false},{"id":"v1.8","date":"2026-11-26","category":"PATCH NOTES","title":"v1.8 — Biome Relics","body":"Every biome has collectible relics. New biome-based gauntlets and crafting recipes give you more reasons to explore and forge.","featured":false},{"id":"v1.7","date":"2026-11-26","category":"PATCH NOTES","title":"v1.7 — Gear & Crafting","body":"Gauntlets, crafting recipes, forge effects and animated gear reveals arrived in Nexora RNG.","featured":false},{"id":"community","date":"2026-11-26","category":"COMMUNITY","title":"The Nexora RNG Discord is here","body":"Thanks to everyone playing, grinding for rare auras and sharing feedback. Keep the suggestions and bug reports coming!","featured":false}]</script><script>
 // v1.9 bulletin: posts are stored in a small editable JSON tag in this HTML.
 // They are global release content (not part of anyone's local game save).
 (() => {
@@ -1304,7 +1326,7 @@ function updateGearHud(){
  const matName=id=>({astral:'Star Fragment',bloom:'Bloom Spore',inferno:'Cinder Shard',void:'Void Echo',crystal:'Crystal Shard',tempest:'Storm Core',abyss:'Abyssal Pearl',celestial:'Sun Sigil',dreamscape:'Dream Petal',glitch:'Glitch Bit',oblivion:'Oblivion Dust',empyrean:'Crown Ember'})[id]||id;
  const materialQuantity=id=>Number(state.materials?.[id]||0);
  const fusionOwned=f=>Number(state.fusions?.[f.id]||0)>0;
- const fusionReady=f=>state.dust>=f.dust&&materialQuantity(f.mat[0])>=f.mat[1]&&f.req.every(([n,c])=>(state.items?.[n]||0)>=c);
+ const fusionReady=f=>state.dust>=f.dust&&materialQuantity(f.mat[0])>=f.mat[1]&&f.req.every(([n,c])=>Number(state.items?.[n]||0)-(Array.isArray(state.favourites)&&state.favourites.includes(n)?1:0)>=c);
  const nodeReady=n=>state.dust>=n.cost&&(!n.material||materialQuantity(n.material[0])>=n.material[1]);
  function refreshTitle(){const badge=$('ascPlayerTitle');if(badge){const a=TITLES.find(x=>x.id===state.equippedTitle);badge.textContent=a?`${a.icon} ${a.title}`:'';badge.style.display=a?'inline-block':'none';}}
  function renderFusions(){
@@ -1427,128 +1449,167 @@ function updateGearHud(){
    }
  });
 })();
-</script>
-<script>
-// Nexora RNG — username-only global leaderboard integration.
+</script><script>
+// Nexora RNG v2.1.7 — player-friendly QoL (save compatible).
 (()=>{
- const API='/.netlify/functions/leaderboard';
- const IDENTITY_KEY='nexora_global_player_v1';
- const el=id=>document.getElementById(id);
- const numberFormat=new Intl.NumberFormat('en-GB');
- const validName=/^[A-Za-z0-9_]{3,16}$/;
- let identity=null,loadBusy=false,syncBusy=false,syncPending=false,syncTimer=0,lastSyncAt=0;
- try{identity=JSON.parse(localStorage.getItem(IDENTITY_KEY)||'null')}catch{identity=null}
- if(!identity||typeof identity.username!=='string'||typeof identity.token!=='string')identity=null;
-
- const getStats=()=>({
-  rolls:cleanInt(state.rolls),
-  best_odds:cleanInt(state.best),
-  stardust:cleanInt(state.dust),
-  unique_auras:Object.entries(state.items||{}).filter(([,count])=>Number(count)>0).length,
-  total_finds:cleanInt(state.totalFinds)
- });
- function cleanInt(value){const n=Number(value);return Number.isFinite(n)?Math.max(0,Math.min(Number.MAX_SAFE_INTEGER,Math.floor(n))):0;}
- function fmtNum(value){return numberFormat.format(cleanInt(value));}
- function esc(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
- async function request(url,options={}){
-  const response=await fetch(url,{...options,headers:{'Content-Type':'application/json',...(options.headers||{})}});
-  const result=await response.json().catch(()=>({error:'The server returned an unreadable response.'}));
-  if(!response.ok)throw new Error(result.error||`Request failed (${response.status}).`);
-  return result;
- }
- function showIdentity(){
-  const has=!!identity;
-  el('lbRegisterPanel').hidden=has;
-  el('lbPlayerPanel').hidden=!has;
-  if(has){el('lbPlayerName').textContent=identity.username;el('lbSyncMessage').textContent='Your progress syncs automatically while you play.';}
- }
- function setIdentityMessage(message){el('lbIdentityMessage').textContent=message;}
- function setSyncMessage(message){if(el('lbSyncMessage'))el('lbSyncMessage').textContent=message;}
-
- el('lbRegisterForm').addEventListener('submit',async event=>{
-  event.preventDefault();
-  const input=el('lbUsername'),button=el('lbRegisterButton');
-  const username=input.value.trim();
-  if(!validName.test(username)){setIdentityMessage('Use 3–16 letters, numbers or underscores.');return;}
-  button.disabled=true;setIdentityMessage('Claiming username…');
-  try{
-   const result=await request(API,{method:'POST',body:JSON.stringify({action:'register',username})});
-   identity={username:result.username,token:result.token};
-   localStorage.setItem(IDENTITY_KEY,JSON.stringify(identity));
-   showIdentity();setSyncMessage('Username claimed. Uploading your current game stats…');
-   await syncNow();
-   await loadLeaderboard();
-  }catch(error){
-   const message=error.message==='username_taken'?'That username is already taken. Choose another one.':error.message;
-   setIdentityMessage(message);
-  }finally{button.disabled=false;}
- });
-
- function queueSync(){
-  if(!identity||!navigator.onLine)return;
-  syncPending=true;
-  if(syncBusy||syncTimer)return;
-  const wait=Math.max(700,5000-(Date.now()-lastSyncAt));
-  syncTimer=setTimeout(()=>{syncTimer=0;syncNow();},wait);
- }
- async function syncNow(){
-  if(!identity||syncBusy)return;
-  if(syncTimer){clearTimeout(syncTimer);syncTimer=0;}
-  syncPending=false;syncBusy=true;
-  try{
-   await request(API,{method:'POST',body:JSON.stringify({action:'sync',token:identity.token,stats:getStats()})});
-   lastSyncAt=Date.now();setSyncMessage('Progress synced · '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}));
-   if(el('tab-leaderboard').classList.contains('active'))loadLeaderboard();
-  }catch(error){setSyncMessage('Sync paused: '+error.message+' · Your local save is still safe.');}
-  finally{
-   syncBusy=false;
-   if(syncPending&&!syncTimer&&navigator.onLine){syncTimer=setTimeout(()=>{syncTimer=0;syncNow();},Math.max(700,5000-(Date.now()-lastSyncAt)));}
+ const $=id=>document.getElementById(id);
+ const safe=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ const favourites=()=>Array.isArray(state.favourites)?state.favourites:[];
+ const isFav=name=>favourites().includes(name);
+ const rarity=a=>{
+   if(a.odds>=1e9)return 'transcendent';
+   if(a.odds>=1e7)return 'mythic';
+   if(a.odds>=1e5)return 'celestial';
+   if(a.odds>=1e3)return 'legendary';
+   if(a.odds>=80)return 'rare';
+   return 'common';
+ };
+ const collection=$('tab-collection');
+ const source=$('inventory');
+ const controls=document.createElement('div');
+ controls.className='qol-filters';
+ controls.innerHTML=`
+  <label><span>Rarity</span><select id="qolRarity">
+   <option value="all">All rarities</option><option value="common">Common</option>
+   <option value="rare">Rare</option><option value="legendary">Legendary</option>
+   <option value="celestial">Celestial</option><option value="mythic">Mythic</option>
+   <option value="transcendent">Transcendent</option>
+  </select></label>
+  <label><span>Show</span><select id="qolInventoryMode">
+   <option value="all">All owned</option><option value="favourites">★ Favourites</option>
+   <option value="duplicates">Duplicates (2+)</option><option value="equipped">Equipped</option>
+  </select></label>
+  <small id="qolCollectionCount" class="qol-count"></small>`;
+ source.before(controls);
+ const sort=$('sort');sort.insertAdjacentHTML('beforeend','<option value="newest">Newest discovered</option><option value="name">Name A–Z</option>');
+ let lastInventoryMarkup='';
+ let currentPage=0;
+ const pageSize=100;
+ function renderInventory(){
+  const rarityChoice=$('qolRarity').value;
+  const mode=$('qolInventoryMode').value;
+  const query=($('searchAura').value||'').toLowerCase();
+  const order=state.firstSeen||{};
+  let list=AURAS.filter(a=>{
+   const n=Number(state.items?.[a.name]||0);
+   return n>0&&a.name.toLowerCase().includes(query)
+    &&(rarityChoice==='all'||rarity(a)===rarityChoice)
+    &&(mode==='all'||mode==='favourites'&&isFav(a.name)||mode==='duplicates'&&n>=2||mode==='equipped'&&state.equipped===a.name);
+  });
+  const sortKey=sort.value;
+  list.sort((a,b)=>sortKey==='count'?Number(state.items[b.name])-Number(state.items[a.name]):
+   sortKey==='newest'?(Number(order[b.name]||0)-Number(order[a.name]||0)||b.odds-a.odds):
+   sortKey==='name'?a.name.localeCompare(b.name):b.odds-a.odds);
+  const max=(currentPage+1)*pageSize;
+  let html=list.slice(0,max).map(a=>{
+    const starred=isFav(a.name),active=state.equipped===a.name;
+    return `<div class="item qol-aura-item ${starred?'qol-starred':''}">
+      <div><b style="color:${a.color}">${safe(a.symbol)} ${safe(a.name)}</b>
+      <small>1 in ${fmt(a.odds)} · Owned: ${fmt(state.items[a.name])} ${starred?'· ★ Protected':''}</small></div>
+      <div class="qol-aura-actions">
+      <button type="button" class="qol-fav-btn" data-fav="${safe(a.name)}" aria-label="${starred?'Remove favourite':'Favourite'} ${safe(a.name)}" title="${starred?'Unfavourite':'Favourite and protect one copy'}">${starred?'★':'☆'}</button>
+      <button type="button" data-equip="${safe(a.name)}">${active?'Equipped':'Equip'}</button>
+      </div></div>`;
+  }).join('');
+  if(list.length>max)html+=`<button type="button" class="qol-showmore" data-qol-more="1">Show more (${fmt(list.length-max)} remaining)</button>`;
+  if(!list.length)html='<p class="muted small">No auras match these filters.</p>';
+  if(lastInventoryMarkup!==html){
+    // Respect the game's existing pointer-safe dynamic button protection.
+    updateMarkupIfChanged(source,html);lastInventoryMarkup=html;
   }
+  $('qolCollectionCount').textContent=fmt(list.length)+' matching auras';
  }
+ window.nexoraRenderInventory=renderInventory;
+ const refreshList=()=>{currentPage=0;lastInventoryMarkup='';renderInventory();};
+ for(const id of ['qolRarity','qolInventoryMode','sort'])$(id).addEventListener('change',refreshList);
+ $('searchAura').addEventListener('input',()=>{clearTimeout(window.nexoraInventoryDebounce);window.nexoraInventoryDebounce=setTimeout(refreshList,80)});
+ source.addEventListener('click',e=>{if(e.target.closest('[data-qol-more]')){currentPage++;lastInventoryMarkup='';renderInventory()}});
 
- const categories={
-  rolls:{field:'rolls',label:'total rolls',value:r=>fmtNum(r.rolls)},
-  rarity:{field:'best_odds',label:'rarest aura',value:r=>Number(r.best_odds)>0?'1 in '+fmtNum(r.best_odds):'—'},
-  stardust:{field:'stardust',label:'peak Stardust',value:r=>fmtNum(r.stardust)},
-  collection:{field:'unique_auras',label:'unique auras',value:r=>fmtNum(r.unique_auras)}
- };
- async function loadLeaderboard(){
-  if(loadBusy)return;
-  loadBusy=true;el('lbRows').innerHTML='<div class="lb-empty">Loading the global leaderboard…</div>';
-  try{
-   const category=el('lbCategory').value;
-   const data=await request(API+'?action=list&category='+encodeURIComponent(category),{method:'GET',headers:{}});
-   const entries=Array.isArray(data.entries)?data.entries:[];
-   if(!entries.length){el('lbRows').innerHTML='<div class="lb-empty">No players yet. Claim a username and become the first name on the board.</div>';}
-   else{
-    const cfg=categories[category]||categories.rolls;
-    el('lbRows').innerHTML=entries.map((row,index)=>`<div class="lb-row ${identity&&row.username===identity.username?'lb-you':''}"><span class="lb-rank">${index+1}</span><div><div class="lb-name">${esc(row.username)}${identity&&row.username===identity.username?' · YOU':''}</div><div class="lb-sub">${fmtNum(row.rolls)} rolls · ${fmtNum(row.unique_auras)} unique auras</div></div><div class="lb-score">${cfg.value(row)}</div></div>`).join('');
-   }
-   el('lbUpdated').textContent='Updated '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
-  }catch(error){
-   el('lbRows').innerHTML=`<div class="lb-empty">${esc(error.message)}<br/><span class="small">Check the Supabase and Netlify setup instructions.</span></div>`;
-   el('lbUpdated').textContent='Unavailable';
-  }finally{loadBusy=false;}
+ // Simple, no-server session tracking: never includes offline simulated rolls.
+ window.nexoraSession=window.nexoraSession||{rolls:0,dust:0,best:0,elapsed:0,visibleSince:document.hidden?0:Date.now()};
+ const session=window.nexoraSession;
+ const panel=document.createElement('div');
+ panel.className='qol-session';
+ panel.innerHTML=`<div class="qol-session-head"><strong>◷ THIS SESSION</strong><span id="qolSessionClock">00:00</span></div>
+ <div class="qol-session-data"><span>Rolls <b id="qolSessionRolls">0</b></span><span>Stardust <b id="qolSessionDust">0</b></span><span>Best <b id="qolSessionBest">—</b></span></div>`;
+ const stats=$('rolls').closest('.dashboard-stats');
+ stats?.appendChild(panel);
+ const elapsed=()=>session.elapsed+(session.visibleSince?Math.max(0,Date.now()-session.visibleSince):0);
+ function renderSession(){
+  const seconds=Math.floor(elapsed()/1000),h=Math.floor(seconds/3600),m=Math.floor((seconds%3600)/60),s=seconds%60;
+  $('qolSessionClock').textContent=(h?String(h).padStart(2,'0')+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+  $('qolSessionRolls').textContent=fmt(session.rolls);$('qolSessionDust').textContent=fmt(session.dust);
+  $('qolSessionBest').textContent=session.best?'1 / '+fmt(session.best):'—';
  }
- el('lbRefresh').addEventListener('click',()=>{queueSync();loadLeaderboard();});
- el('lbCategory').addEventListener('change',loadLeaderboard);
- document.querySelector('[data-tab="leaderboard"]').addEventListener('click',()=>{loadLeaderboard();queueSync();});
- window.addEventListener('online',()=>{queueSync();loadLeaderboard();});
- // Poll the shared board while it is visible so updates from other players appear automatically.
- setInterval(()=>{if(!document.hidden&&el('tab-leaderboard').classList.contains('active'))loadLeaderboard();},15000);
+ document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){if(session.visibleSince)session.elapsed+=Date.now()-session.visibleSince;session.visibleSince=0}
+  else if(!session.visibleSince)session.visibleSince=Date.now();
+  renderSession();
+ });
+ setInterval(()=>{if(!document.hidden)renderSession()},1000);
+ window.nexoraRecordSession=(a,gain)=>{session.rolls++;session.dust+=gain;session.best=Math.max(session.best,a.odds);renderSession();};
+ renderSession();
 
- // Watch the same state fields shown on the local stats panel. The short throttle
- // prevents an HTTP request for every individual auto-roll animation.
- const previousUpdate=update;
- let lastFingerprint='';
- update=function(...args){
-  const result=previousUpdate.apply(this,args);
-  const fingerprint=JSON.stringify(getStats());
-  if(fingerprint!==lastFingerprint){lastFingerprint=fingerprint;queueSync();}
-  return result;
+ // Quest completed notification with direct navigation to relevant quest period.
+ const notifyHost=document.createElement('div');
+ notifyHost.id='qolQuestNotifications';notifyHost.setAttribute('aria-live','polite');
+ document.body.appendChild(notifyHost);
+ let currentToastTimer=0;
+ const queue=[];
+ let busy=false;
+ function nextToast(){
+  if(busy||!queue.length)return;
+  busy=true;const item=queue.shift();
+  const node=document.createElement('div');
+  node.className='qol-quest-toast';
+  node.innerHTML=`<span>🏆 <strong>Quest completed!</strong><small>${safe(item.title)} · ${safe(item.period)}</small></span><button type="button">View & claim</button><button type="button" aria-label="Dismiss notification">×</button>`;
+  notifyHost.appendChild(node);
+  const dismiss=()=>{clearTimeout(currentToastTimer);node.remove();busy=false;setTimeout(nextToast,100)};
+  node.querySelectorAll('button')[0].onclick=()=>{
+   const tab=document.querySelector('[data-tab="quests"]');
+   tab?.click(); // uses existing tab activation and closes the menu as normal
+   document.querySelector(`[data-quest-period="${item.period}"]`)?.click();
+   dismiss();
+  };
+  node.querySelectorAll('button')[1].onclick=dismiss;
+  currentToastTimer=setTimeout(dismiss,6500);
+ }
+ window.nexoraQuestNotify=(period,title)=>{queue.push({period,title});nextToast();};
+
+ // Fast accessible biome travel, preserving the portal cinematic.
+ const actions=$('roll').closest('.actions');
+ const travelBar=document.createElement('div');
+ travelBar.className='qol-travel';
+ travelBar.innerHTML='<label for="qolBiomeSelect">☄ QUICK TRAVEL</label><select id="qolBiomeSelect" aria-label="Quick biome travel"></select><button id="qolBiomeGo" type="button">Travel ↗</button>';
+ actions?.insertAdjacentElement('afterend',travelBar);
+ function refreshQuickTravel(){
+  const sel=$('qolBiomeSelect');
+  const selected=sel.value;
+  const html=Object.entries(BIOMES).map(([name,b])=>{
+   const locked=state.rolls<b.need;
+   return `<option value="${safe(name)}" ${locked?'disabled':''}>${safe(b.icon)} ${safe(name)}${locked?' · '+fmt(b.need)+' rolls':''}</option>`;
+  }).join('');
+  if(sel.dataset.unlockMark!==String(Object.entries(BIOMES).filter(([,b])=>state.rolls>=b.need).length)){
+   sel.innerHTML=html;
+   sel.dataset.unlockMark=String(Object.entries(BIOMES).filter(([,b])=>state.rolls>=b.need).length);
+  }
+  sel.value=(selected&&state.rolls>=BIOMES[selected]?.need?selected:state.biome)||'Astral';
+  $('qolBiomeGo').disabled=sel.value===state.biome;
+ }
+ $('qolBiomeSelect').addEventListener('change',()=>{$('qolBiomeGo').disabled=$('qolBiomeSelect').value===state.biome});
+ $('qolBiomeGo').onclick=()=>{
+   const name=$('qolBiomeSelect').value;
+   if(name&&name!==state.biome&&BIOMES[name]&&state.rolls>=BIOMES[name].need)travelToBiome(name);
  };
- showIdentity();
- if(identity){setSyncMessage('Checking your player profile…');queueSync();}
+ const obs=new MutationObserver(()=>{refreshQuickTravel()});
+ obs.observe($('biomes'),{childList:true});
+ const oldUpdate=update;
+ update=function(){oldUpdate();refreshQuickTravel();};
+ const oldApplyBiome=applyBiome;
+ applyBiome=function(...args){const result=oldApplyBiome(...args);$('qolBiomeSelect').value=state.biome||'Astral';refreshQuickTravel();return result};
+ refreshQuickTravel();
+
+ // Favourite protection when crafting/fusion is handled in those systems' ingredient checks.
+ renderInventory();
 })();
-</script>
-</body></html>
+</script></body></html>
