@@ -452,7 +452,27 @@ body{background:radial-gradient(ellipse at 55% 5%,#14102e 0%,#050815 49%,#02040b
 #qolRecipeFilters select{padding:9px 10px;color:#ecedff;background:#111a30;border:1px solid #9288c452;border-radius:10px}
 #qolRecipeCount{font-size:11px;color:#9aacc8}
 @media(max-width:580px){.qol-session{padding:9px}.qol-travel{gap:5px}.qol-travel select{max-width:none}.qol-filters{grid-template-columns:1fr 1fr}.qol-aura-actions button{padding:7px 6px}.qol-quest-toast{flex-wrap:wrap}}
-</style></head><body><div aria-hidden="true" class="nex-menu-scrim" id="nexMenuScrim"></div><aside aria-hidden="true" aria-label="Game navigation" class="nex-menu-drawer" id="nexMenuDrawer"><div class="nex-drawer-head"><div><div class="nex-drawer-overline">✦ THE COSMOS AWAITS</div><div class="nex-drawer-title">NEXORA RNG</div><div class="nex-drawer-sub">Choose where to go</div></div><button aria-label="Close game menu" class="nex-menu-close" id="nexMenuClose" type="button">✕</button></div><nav aria-label="Nexora game sections" class="game-tabs"><button aria-pressed="true" class="menu-tab active" data-tab="collection" type="button"><span class="menu-tab-icon">◈</span><span>Collection</span></button><button aria-pressed="false" class="menu-tab" data-tab="shop" type="button"><span class="menu-tab-icon">✧</span><span>Shop</span></button><button aria-pressed="false" class="menu-tab" data-tab="gear" type="button"><span class="menu-tab-icon">🧤</span><span>Gear</span></button><button aria-pressed="false" class="menu-tab" data-tab="crafting" type="button"><span class="menu-tab-icon">⚒</span><span>Crafting</span></button><button aria-pressed="false" class="menu-tab" data-tab="fusion" type="button"><span class="menu-tab-icon">⚗</span><span>Fusion</span></button><button aria-pressed="false" class="menu-tab" data-tab="ascension" type="button"><span class="menu-tab-icon">✶</span><span>Ascension</span></button><button aria-pressed="false" class="menu-tab" data-tab="titles" type="button"><span class="menu-tab-icon">🏅</span><span>Titles</span></button><button aria-pressed="false" class="menu-tab" data-tab="biomes" type="button"><span class="menu-tab-icon">☄</span><span>Biomes</span></button><button aria-pressed="false" class="menu-tab" data-tab="quests" type="button"><span class="menu-tab-icon">🏆</span><span>Quests</span></button><button aria-pressed="false" class="menu-tab" data-tab="info" type="button"><span class="menu-tab-icon">ⓘ</span><span>Info</span></button><button aria-pressed="false" class="menu-tab" data-tab="bulletin" type="button"><span class="menu-tab-icon">📣</span><span>Bulletin</span></button><button aria-pressed="false" class="menu-tab" data-tab="gallery" type="button"><span class="menu-tab-icon">🎞</span><span>Gallery</span></button><button aria-pressed="false" class="menu-tab" data-tab="settings" type="button"><span class="menu-tab-icon">⚙</span><span>Settings</span></button></nav><div class="nex-drawer-foot">✧ Discover · Craft · Ascend</div></aside><canvas id="sky"></canvas><div class="shell"><header><div class="brand">✦ NEXORA <span>RNG</span></div><span class="asc-player-title" id="ascPlayerTitle" style="display:none;margin-left:10px"></span><span class="brand-subtitle">DELUXE // REFORGED</span><div class="row"><span class="pill">✧ Luck: <b id="luck">1.00×</b></span><span class="pill">💠 Stardust: <b id="dust">0</b></span><button id="sound">🔊 Sound On</button></div></header><div class="grid"><main class="panel arena game-stage"><button aria-controls="nexMenuDrawer" aria-expanded="false" aria-label="Open game menu" class="nex-menu-toggle" id="nexMenuToggle" type="button">☰</button><div><div class="eyebrow">THE COSMOS IS YOURS</div><h1>Your next discovery awaits.</h1><p class="muted small">1,221 auras · Infinite possibilities</p></div><div class="orbit" id="orbit"><div class="ring one"></div><div class="ring two"></div><div class="core" id="core">✦</div><div class="aura-halo halo-one"></div><div class="aura-halo halo-two"></div><div class="aura-star north"></div><div class="aura-star south"></div><div class="aura-star east"></div><div class="aura-star west"></div></div><div aria-live="polite" class="result"><div class="rarity-tier" id="rarityTier">AWAITING DISCOVERY</div><div class="resultName" id="result">Ready to roll?</div><div class="chance" id="chance">Tap ROLL to discover your first aura</div></div><div><div class="actions"><button class="primary roll" id="roll">✦ ROLL</button><button class="switch" id="auto">⟳ Auto Roll: OFF</button><button class="quick-link" id="quickInventory">◈ COLLECTION</button><button class="quick-link" id="quickBiome">☄ BIOMES</button></div><p class="small muted">Space = roll · Auto roll unlocks after 10 rolls · Progress saves automatically</p></div><div class="stage-bottom-info">✧ Each roll holds a possibility. Every discovery is yours.</div><div class="gear-hud muted small" id="gearHud">No gauntlet equipped.</div></main><aside class="panel side control-center"><div class="dashboard-stats"><h2>YOUR STATS</h2><div class="statGrid"><div class="stat"><strong id="rolls">0</strong><span>Total Rolls</span></div><div class="stat"><strong id="unique">0</strong><span>Unique Auras</span></div><div class="stat"><strong id="best">—</strong><span>Rarest Odds</span></div></div></div><div class="game-tab-content"><section aria-label="Collection" class="game-pane active" id="tab-collection"><div><div class="row"><h2>YOUR COLLECTION <span class="muted" style="font-size:11px">· 1,221 total</span></h2><select class="pill" id="sort"><option value="rare">Rarest first</option><option value="count">Most owned</option></select></div><input autocomplete="off" class="searchAura" id="searchAura" placeholder="Search your auras..."/><div class="inventory" id="inventory"></div></div><div><h2>RECENT FINDS</h2><div class="log" id="log"></div></div></section><section aria-label="Shop" class="game-pane" id="tab-shop"><div><h2>STARDUST SHOP</h2><div class="item"><div><b>🍀 Luck Charm</b><small id="upgradeDesc">+0.15× permanent luck · Cost: 100</small></div><button id="upgrade">Buy</button></div><p class="small muted">Every roll earns stardust. Better luck slightly improves your chances of rare auras.</p></div><div class=""><h2>⚗️ POTIONS &amp; CRAFTING</h2><div class="item"><div><b>Lucky Elixir</b><small>2× luck for 5 minutes · 250 Stardust + 5 Ember</small></div><button id="brew">Brew</button></div><div class="small muted" id="potionStatus" style="margin-top:8px"></div></div><div class="astral-shop-expansion"><h2>✦ STARLIGHT EXCHANGE</h2><p class="small muted">Extra upgrades to complement your gauntlets and crafting. Your purchases save automatically.</p><div class="astral-shop-items" id="astralShopItems"></div></div></section><section aria-label="Gear" class="game-pane" id="tab-gear"><div><h2>🧤 GAUNTLETS</h2><p class="small muted">Forge powerful gauntlets from duplicate auras and Stardust. Equip one at a time for strong bonuses.</p><div class="forge-grid" id="gearList"></div></div></section><section aria-label="Crafting" class="game-pane" id="tab-crafting"><div><h2>⚒ FORGE &amp; CRAFTING</h2><p class="small muted">Turn duplicate auras into temporary boosts and permanent forge upgrades. Crafting should feel rewarding, not just another button.</p><div class="forge-banner muted small" id="activeForgeBuffs">No forge buffs active.</div><div class="materials-section"><h2>✧ BIOME RELICS</h2><p class="small muted">Roll in each biome to gather its special relic. Relics are bonus drops, not replacements for auras.</p><div class="material-grid" id="materialList"></div></div><div id="qolRecipeFilters"><label for="qolRecipeMode">Recipe filter</label><select id="qolRecipeMode"><option value="all">All recipes</option><option value="ready">Ready to craft</option><option value="missing">Missing materials</option></select><span id="qolRecipeCount"></span></div><div class="forge-grid" id="recipeList"></div></div></section><section aria-label="Biomes" class="game-pane" id="tab-biomes"><div class=""><h2>🌌 BIOMES</h2><p class="small muted">Change the world and boost your luck. Unlock new realms with total rolls.</p><div class="realmList" id="biomes"></div></div></section><section aria-label="Quests" class="game-pane" id="tab-quests"><div class=""><h2>🏆 QUESTS &amp; ACHIEVEMENTS · 5 PER PERIOD</h2><div aria-label="Quest reset period" class="quest-switcher" role="group"><button aria-pressed="true" class="quest-period active" data-quest-period="hourly">Hourly</button><button aria-pressed="false" class="quest-period" data-quest-period="daily">Daily</button><button aria-pressed="false" class="quest-period" data-quest-period="weekly">Weekly</button></div><p class="small muted" id="questCountdown">Loading quest timer…</p><p class="small muted">Quest progress counts only while you are actively playing with the game open. Offline rewards still grant auras and Stardust, but never advance quests.</p><div class="questList" id="quests"></div></div></section><section aria-label="Settings" class="game-pane" id="tab-settings"><div class=""><h2>⚙️ ROLL SETTINGS</h2><label class="small"><input id="fastRoll" type="checkbox"/> Fast roll animation</label><p class="small muted">Faster animation also speeds up active auto rolling. Offline simulation remains 2 rolls/second.</p><div class="settings-group"><h2>🎮 GAME PREFERENCES</h2>
+</style><style id="nx-guide-style">
+#nx-guide { position:fixed; inset:0; width:100%; max-width:none; height:100%; max-height:none; margin:0; padding:0; border:0; overflow:hidden; background:transparent; color:#f6f1ff; }
+#nx-guide::backdrop { background:transparent; }
+#nx-guide-ring { position:absolute; border:2px solid #dfc8ff; border-radius:12px; box-shadow:0 0 0 200vmax #050614c9,0 0 26px #9c73ff; pointer-events:none; }
+#nx-guide-ring[hidden] { display:block; inset:0; border:0; border-radius:0; background:#050614c9; box-shadow:none; }
+#nx-guide-card { position:absolute; inset:auto 12px 12px; width:min(440px,calc(100% - 24px)); margin-inline:auto; max-height:calc(100% - 24px); overflow:auto; padding:clamp(14px,3vw,24px); border:1px solid #a78ae9; border-radius:20px; background:linear-gradient(140deg,#261a43,#10152b 78%); box-shadow:0 16px 50px #02030bb8; }
+#nx-guide-card[data-placement="top"] { top:12px; bottom:auto; }
+#nx-guide-step { color:#e4caff; font-weight:750; font-size:.78rem; }
+#nx-guide-progress { display:block; width:100%; height:5px; margin:9px 0 13px; accent-color:#c4a0ff; }
+#nx-guide-title { font-size:clamp(1.25rem,4vw,1.65rem); margin:0; letter-spacing:normal; }
+#nx-guide-copy { margin:8px 0 16px; line-height:1.45; color:#e5def4; }
+.nx-guide-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.nx-guide-actions button { min-height:44px; padding:8px 12px; }
+.nx-guide-actions button:focus-visible, #nx-guide-replay:focus-visible { outline:2px solid #e4caff; outline-offset:3px; }
+#nx-guide-skip { margin-inline-end:auto; }
+#nx-guide-back:disabled { opacity:.5; }
+html.nx-guide-active, .nx-guide-active .game-tab-content { scroll-behavior:auto!important; }
+.nx-guide-active .game-pane { animation:none!important; content-visibility:visible!important; }
+.nx-guide-active :is(.nex-menu-drawer,.nex-menu-scrim) { transition:none!important; }
+</style>
+</head><body><div aria-hidden="true" class="nex-menu-scrim" id="nexMenuScrim"></div><aside aria-hidden="true" aria-label="Game navigation" class="nex-menu-drawer" id="nexMenuDrawer"><div class="nex-drawer-head"><div><div class="nex-drawer-overline">✦ THE COSMOS AWAITS</div><div class="nex-drawer-title">NEXORA RNG</div><div class="nex-drawer-sub">Choose where to go</div></div><button aria-label="Close game menu" class="nex-menu-close" id="nexMenuClose" type="button">✕</button></div><nav aria-label="Nexora game sections" class="game-tabs"><button aria-pressed="true" class="menu-tab active" data-tab="collection" type="button"><span class="menu-tab-icon">◈</span><span>Collection</span></button><button aria-pressed="false" class="menu-tab" data-tab="shop" type="button"><span class="menu-tab-icon">✧</span><span>Shop</span></button><button aria-pressed="false" class="menu-tab" data-tab="gear" type="button"><span class="menu-tab-icon">🧤</span><span>Gear</span></button><button aria-pressed="false" class="menu-tab" data-tab="crafting" type="button"><span class="menu-tab-icon">⚒</span><span>Crafting</span></button><button aria-pressed="false" class="menu-tab" data-tab="fusion" type="button"><span class="menu-tab-icon">⚗</span><span>Fusion</span></button><button aria-pressed="false" class="menu-tab" data-tab="ascension" type="button"><span class="menu-tab-icon">✶</span><span>Ascension</span></button><button aria-pressed="false" class="menu-tab" data-tab="titles" type="button"><span class="menu-tab-icon">🏅</span><span>Titles</span></button><button aria-pressed="false" class="menu-tab" data-tab="biomes" type="button"><span class="menu-tab-icon">☄</span><span>Biomes</span></button><button aria-pressed="false" class="menu-tab" data-tab="quests" type="button"><span class="menu-tab-icon">🏆</span><span>Quests</span></button><button aria-pressed="false" class="menu-tab" data-tab="info" type="button"><span class="menu-tab-icon">ⓘ</span><span>Info</span></button><button aria-pressed="false" class="menu-tab" data-tab="bulletin" type="button"><span class="menu-tab-icon">📣</span><span>Bulletin</span></button><button aria-pressed="false" class="menu-tab" data-tab="gallery" type="button"><span class="menu-tab-icon">🎞</span><span>Gallery</span></button><button aria-pressed="false" class="menu-tab" data-tab="settings" type="button"><span class="menu-tab-icon">⚙</span><span>Settings</span></button></nav><div class="nex-drawer-foot">✧ Discover · Craft · Ascend</div></aside><canvas id="sky"></canvas><div class="shell"><header><div class="brand">✦ NEXORA <span>RNG</span></div><span class="asc-player-title" id="ascPlayerTitle" style="display:none;margin-left:10px"></span><span class="brand-subtitle">DELUXE // REFORGED</span><div class="row"><span class="pill">✧ Luck: <b id="luck">1.00×</b></span><span class="pill">💠 Stardust: <b id="dust">0</b></span><button id="sound">🔊 Sound On</button></div></header><div class="grid"><main class="panel arena game-stage"><button aria-controls="nexMenuDrawer" aria-expanded="false" aria-label="Open game menu" class="nex-menu-toggle" id="nexMenuToggle" type="button">☰</button><div><div class="eyebrow">THE COSMOS IS YOURS</div><h1>Your next discovery awaits.</h1><p class="muted small">1,221 auras · Infinite possibilities</p></div><div class="orbit" id="orbit"><div class="ring one"></div><div class="ring two"></div><div class="core" id="core">✦</div><div class="aura-halo halo-one"></div><div class="aura-halo halo-two"></div><div class="aura-star north"></div><div class="aura-star south"></div><div class="aura-star east"></div><div class="aura-star west"></div></div><div aria-live="polite" class="result"><div class="rarity-tier" id="rarityTier">AWAITING DISCOVERY</div><div class="resultName" id="result">Ready to roll?</div><div class="chance" id="chance">Tap ROLL to discover your first aura</div></div><div><div class="actions"><button class="primary roll" id="roll">✦ ROLL</button><button class="switch" id="auto">⟳ Auto Roll: OFF</button><button class="quick-link" id="quickInventory">◈ COLLECTION</button><button class="quick-link" id="quickBiome">☄ BIOMES</button></div><p class="small muted">Space = roll · Auto roll unlocks after 10 rolls · Progress saves automatically</p></div><div class="stage-bottom-info">✧ Each roll holds a possibility. Every discovery is yours.</div><div class="gear-hud muted small" id="gearHud">No gauntlet equipped.</div></main><aside class="panel side control-center"><div class="dashboard-stats"><h2>YOUR STATS</h2><div class="statGrid"><div class="stat"><strong id="rolls">0</strong><span>Total Rolls</span></div><div class="stat"><strong id="unique">0</strong><span>Unique Auras</span></div><div class="stat"><strong id="best">—</strong><span>Rarest Odds</span></div></div></div><div class="game-tab-content"><section aria-label="Collection" class="game-pane active" id="tab-collection"><div><div class="row"><h2>YOUR COLLECTION <span class="muted" style="font-size:11px">· 1,221 total</span></h2><select class="pill" id="sort"><option value="rare">Rarest first</option><option value="count">Most owned</option></select></div><input autocomplete="off" class="searchAura" id="searchAura" placeholder="Search your auras..."/><div class="inventory" id="inventory"></div></div><div><h2>RECENT FINDS</h2><div class="log" id="log"></div></div></section><section aria-label="Shop" class="game-pane" id="tab-shop"><div><h2>STARDUST SHOP</h2><div class="item"><div><b>🍀 Luck Charm</b><small id="upgradeDesc">+0.15× permanent luck · Cost: 100</small></div><button id="upgrade">Buy</button></div><p class="small muted">Every roll earns stardust. Better luck slightly improves your chances of rare auras.</p></div><div class=""><h2>⚗️ POTIONS &amp; CRAFTING</h2><div class="item"><div><b>Lucky Elixir</b><small>2× luck for 5 minutes · 250 Stardust + 5 Ember</small></div><button id="brew">Brew</button></div><div class="small muted" id="potionStatus" style="margin-top:8px"></div></div><div class="astral-shop-expansion"><h2>✦ STARLIGHT EXCHANGE</h2><p class="small muted">Extra upgrades to complement your gauntlets and crafting. Your purchases save automatically.</p><div class="astral-shop-items" id="astralShopItems"></div></div></section><section aria-label="Gear" class="game-pane" id="tab-gear"><div><h2>🧤 GAUNTLETS</h2><p class="small muted">Forge powerful gauntlets from duplicate auras and Stardust. Equip one at a time for strong bonuses.</p><div class="forge-grid" id="gearList"></div></div></section><section aria-label="Crafting" class="game-pane" id="tab-crafting"><div><h2>⚒ FORGE &amp; CRAFTING</h2><p class="small muted">Turn duplicate auras into temporary boosts and permanent forge upgrades. Crafting should feel rewarding, not just another button.</p><div class="forge-banner muted small" id="activeForgeBuffs">No forge buffs active.</div><div class="materials-section"><h2>✧ BIOME RELICS</h2><p class="small muted">Roll in each biome to gather its special relic. Relics are bonus drops, not replacements for auras.</p><div class="material-grid" id="materialList"></div></div><div id="qolRecipeFilters"><label for="qolRecipeMode">Recipe filter</label><select id="qolRecipeMode"><option value="all">All recipes</option><option value="ready">Ready to craft</option><option value="missing">Missing materials</option></select><span id="qolRecipeCount"></span></div><div class="forge-grid" id="recipeList"></div></div></section><section aria-label="Biomes" class="game-pane" id="tab-biomes"><div class=""><h2>🌌 BIOMES</h2><p class="small muted">Change the world and boost your luck. Unlock new realms with total rolls.</p><div class="realmList" id="biomes"></div></div></section><section aria-label="Quests" class="game-pane" id="tab-quests"><div class=""><h2>🏆 QUESTS &amp; ACHIEVEMENTS · 5 PER PERIOD</h2><div aria-label="Quest reset period" class="quest-switcher" role="group"><button aria-pressed="true" class="quest-period active" data-quest-period="hourly">Hourly</button><button aria-pressed="false" class="quest-period" data-quest-period="daily">Daily</button><button aria-pressed="false" class="quest-period" data-quest-period="weekly">Weekly</button></div><p class="small muted" id="questCountdown">Loading quest timer…</p><p class="small muted">Quest progress counts only while you are actively playing with the game open. Offline rewards still grant auras and Stardust, but never advance quests.</p><div class="questList" id="quests"></div></div></section><section aria-label="Settings" class="game-pane" id="tab-settings"><div class=""><h2>⚙️ ROLL SETTINGS</h2><label class="small"><input id="fastRoll" type="checkbox"/> Fast roll animation</label><p class="small muted">Faster animation also speeds up active auto rolling. Offline simulation remains 2 rolls/second.</p><div class="settings-group"><h2>🎮 GAME PREFERENCES</h2>
 <label class="option-row"><span>Stop Auto Roll on rare find<small>Automatically pause when a desired rarity appears</small></span><select id="pref-autoStop"><option value="off">Never</option><option value="1000">1 in 1,000+</option><option value="100000">1 in 100,000+</option><option value="1000000">1 in 1,000,000+</option><option value="1000000000">1 in 1 billion+</option></select></label>
 <label class="option-row"><span>Full-screen rare reveals<small>Big discoveries get a cinematic splash</small></span><input checked="" id="pref-reveals" type="checkbox"/></label>
 <label class="option-row"><span>Show rarity odds<small>Display odds beneath each roll</small></span><input checked="" id="pref-odds" type="checkbox"/></label>
@@ -461,7 +481,7 @@ body{background:radial-gradient(ellipse at 55% 5%,#14102e 0%,#050815 49%,#02040b
 <label class="option-row"><span>Background animations<small>Reduce movement and spinning effects</small></span><input checked="" id="pref-animations" type="checkbox"/></label>
 <label class="option-row"><span>Compact interface<small>Tighter menus and inventory spacing</small></span><input id="pref-compact" type="checkbox"/></label>
 <label class="option-row"><span>Interface accent<small>Choose a colour for buttons and active tabs</small></span><select id="pref-theme"><option value="biome">Match biome</option><option value="violet">Violet</option><option value="cyan">Cyan</option><option value="rose">Rose</option><option value="gold">Gold</option></select></label>
-</div></div><div class="toolbar"><button id="export">Export Save</button><button id="import">Import Save</button><input accept=".json" hidden="" id="file" type="file"/><button id="reset">New Game / Reset Progress</button></div></section><section aria-label="Game information" class="game-pane" id="tab-info"><div class="board-header"><span class="board-kicker">✧ NEXORA ARCHIVES</span><h2>THE INFORMATION BOARD</h2><p class="muted small">New here? Everything you need to know about rolls, currencies, crafting and saving.</p></div>
+</div></div><div class="toolbar"><button id="nx-guide-replay" type="button">Replay tutorial</button><button id="export">Export Save</button><button id="import">Import Save</button><input accept=".json" hidden="" id="file" type="file"/><button id="reset">New Game / Reset Progress</button></div></section><section aria-label="Game information" class="game-pane" id="tab-info"><div class="board-header"><span class="board-kicker">✧ NEXORA ARCHIVES</span><h2>THE INFORMATION BOARD</h2><p class="muted small">New here? Everything you need to know about rolls, currencies, crafting and saving.</p></div>
 <div class="board-hero"><span class="board-hero-icon">◈</span><div><strong>WELCOME TO NEXORA RNG</strong><p>Roll for auras, collect rare discoveries, travel across 12 biomes, and forge equipment that increases your luck. There are 1,221 auras to find.</p></div></div>
 <h2>✦ CURRENCIES &amp; RESOURCES</h2>
 <div class="board-card"><div class="board-card-icon">✧</div><div><h3>STARDUST <span class="board-tag">MAIN CURRENCY</span></h3><p>Earn Stardust each time you roll. Spend it in the Shop on permanent luck upgrades and potions, or use it to craft gauntlets, boosts and upgrades in the Forge.</p></div></div>
@@ -535,7 +555,28 @@ const BIOMES={
  Empyrean:{relic:'👑 Crown Ember',relicId:'empyrean',icon:'👑',need:1000000,luck:3.75,desc:'The final cosmic sanctuary'}
 };
 const $=id=>document.getElementById(id),KEY='astral_rng_v1',initial=()=>({rolls:0,dust:0,luckLevel:0,items:{},equipped:null,history:[],best:0,autoEnabled:false,lastSeen:Date.now()});
-let state;try{state={...initial(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{state=initial()}
+function normalizeSave(state) {
+ state.biome=BIOMES[state.biome]?state.biome:'Astral';
+ state.fastRoll=!!state.fastRoll;
+ state.dailyRolls=Number(state.dailyRolls)||0;
+ state.questDate??=new Date().toDateString();
+ if(state.questDate!==new Date().toDateString()){state.questDate=new Date().toDateString();state.dailyRolls=0}
+ state.materials ??= {};
+ state.gauntlets ??= {};
+ state.equippedGauntlet ??= null;
+ state.forgeBuffs = {focusUntil:0,prosperUntil:0,flowUntil:0,...(state.forgeBuffs||{})};
+ state.forgePermanent = {...(state.forgePermanent||{})};
+ state.shopEffects ??= {speedLevel:0,surgeUntil:0,relicUntil:0};
+ state.cinematicHistory ??= [];
+ state.cinematicEnabled ??= true;
+ state.ascension ??= {};
+ state.fusions ??= {};
+ state.titlesEarned ??= [];
+ state.equippedTitle ??= '';
+ return state;
+}
+
+let state;try{state=normalizeSave({...initial(),...JSON.parse(localStorage.getItem(KEY)||'{}')})}catch{state=normalizeSave(initial())}
 let rolling=false,auto=false,sound=true,ctx=null,timer=null;const OFFLINE_INTERVAL=500,OFFLINE_CAP=7*24*60*60*1000;
 
 // Nexora RNG v2.1.8 — one active tab per browser profile and website origin.
@@ -561,13 +602,14 @@ function nexoraLoseActive(){
  nexoraActiveTab=false;auto=false;rolling=false;
  $('roll').disabled=true;
  $('auto').textContent='⟳ Auto Roll: OFF';$('auto').classList.remove('on');
+ nexoraGuide.onInactiveTab();
  if(!nexoraTabOverlay.isConnected)document.body.appendChild(nexoraTabOverlay);
 }
 function nexoraBecomeActive(){
  if(nexoraActiveTab)return;
  nexoraActiveTab=true;
  const saved=localStorage.getItem(KEY);
- try{if(saved)state={...initial(),...JSON.parse(saved)}}catch{}
+ try{if(saved)state=normalizeSave({...initial(),...JSON.parse(saved)})}catch{}
  auto=!!state.autoEnabled&&state.rolls>=10;
  rolling=false;
  $('roll').disabled=false;
@@ -577,6 +619,7 @@ function nexoraBecomeActive(){
  // A new active tab always reloads the latest save first; never merge stale
  // inventory values from an inactive tab into a newer save.
  update();refreshExtras();applyBiome(false);
+ nexoraGuide.onActiveTab(saved);
  catchUpOffline();
 }
 function nexoraTryLease(){
@@ -728,7 +771,7 @@ $('inventory').onclick=e=>{
 };
 $('sort').onchange=update;document.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!['INPUT','BUTTON','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();roll()}});
 $('export').onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='astral-rng-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
-$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{if(!nexoraActiveTab)return;try{let d=JSON.parse(await e.target.files[0].text());if(!d||!Number.isFinite(d.rolls)||typeof d.items!=='object')throw Error();if(!confirm('Replace your current save?'))return;state={...initial(),...d};auto=false;state.autoEnabled=false;state.lastSeen=Date.now();save();update();toast('Save imported')}catch{toast('Invalid save file')}};
+$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{if(!nexoraActiveTab)return;try{let d=JSON.parse(await e.target.files[0].text());if(!d||!Number.isFinite(d.rolls)||typeof d.items!=='object')throw Error();if(!confirm('Replace your current save?'))return;state=normalizeSave({...initial(),...d});auto=false;state.autoEnabled=false;state.lastSeen=Date.now();save();update();toast('Save imported')}catch{toast('Invalid save file')}};
 $('reset').onclick=()=>{if(!nexoraActiveTab)return;
  if(!confirm('Start a completely NEW game? This permanently deletes your local rolls, auras, Stardust, equipment, biome unlocks, quests and preferences. Export a save first if you want a backup.'))return;
  // Block roll completions, periodic heartbeat, visibilitychange and pagehide from
@@ -821,11 +864,6 @@ $('auto').textContent='⟳ Auto Roll: '+(auto?'ON':'OFF');$('auto').classList.to
 // Offline catch-up starts after expansion features are initialised.
 
 
-state.biome=BIOMES[state.biome]?state.biome:'Astral';
-state.fastRoll=!!state.fastRoll;
-state.dailyRolls=Number(state.dailyRolls)||0;
-state.questDate??=new Date().toDateString();
-if(state.questDate!==new Date().toDateString()){state.questDate=new Date().toDateString();state.dailyRolls=0}
 // Reforged quest seasons: hourly UTC wall-clock, daily UTC and weekly Monday UTC.
 const QUEST_DEFS={
  hourly:[
@@ -1016,11 +1054,6 @@ const recipeTab=document.getElementById('recipeList');
 if(!gearTab||!recipeTab)return;
 protectDynamicButtons(gearTab);
 protectDynamicButtons(recipeTab);
-state.materials ??= {};
-state.gauntlets ??= {};
-state.equippedGauntlet ??= null;
-state.forgeBuffs = {focusUntil:0,prosperUntil:0,flowUntil:0,...(state.forgeBuffs||{})};
-state.forgePermanent = {...(state.forgePermanent||{})};
 const MATERIALS={
  Astral:['astral','Star Fragment','✦','#c5b0ff'],Bloom:['bloom','Bloom Spore','🌿','#7dffc1'],Inferno:['inferno','Cinder Shard','🔥','#ffad71'],Void:['void','Void Echo','◈','#c29aff'],
  Crystal:['crystal','Crystal Shard','💎','#8cecff'],Tempest:['tempest','Storm Core','⚡','#8eb5ff'],Abyss:['abyss','Abyssal Pearl','🌊','#7afbeb'],Celestial:['celestial','Sun Sigil','☀','#ffe08b'],
@@ -1262,9 +1295,6 @@ function updateGearHud(){
 </script><script>// Nexora RNG v2.0 — public release additions
 (()=>{
  const el=id=>document.getElementById(id);
- state.shopEffects ??= {speedLevel:0,surgeUntil:0,relicUntil:0};
- state.cinematicHistory ??= [];
- state.cinematicEnabled ??= true;
  const SPEED_COSTS=[5000,11000,20000,34000,52000];
  const special=a=>a&&a.odds>=1000000;
  const tier=a=>a.name==='Dawn Eclipse'?'dawn':a.odds>=1000000000?'god':a.odds>=100000000?'mythic':'rare';
@@ -1363,10 +1393,6 @@ function updateGearHud(){
 // Nexora RNG v2.1 — Aura fusion, three ascension paths, achievements & titles
 (()=>{
  const $=id=>document.getElementById(id);
- state.ascension ??= {};
- state.fusions ??= {};
- state.titlesEarned ??= [];
- state.equippedTitle ??= '';
  const FUSIONS=[
   {id:'verdant-sovereign',name:'Verdant Sovereign',symbol:'❀',color:'#87ffc4',glow:'#54dca1',label:'THE EVERGROWING',req:[['Verdant',45],['Ember',20]],dust:3200,mat:['bloom',12]},
   {id:'solar-ascendant',name:'Solar Ascendant',symbol:'☼',color:'#ffcf73',glow:'#ffaf41',label:'THE SOLAR CROWN',req:[['Solaris',18],['Frostveil',15]],dust:14500,mat:['inferno',20]},
@@ -1697,4 +1723,152 @@ function updateGearHud(){
  // Favourite protection when crafting/fusion is handled in those systems' ingredient checks.
  renderInventory();
 })();
-</script></body></html>
+</script><dialog id="nx-guide" aria-labelledby="nx-guide-title" aria-describedby="nx-guide-copy">
+  <div id="nx-guide-ring" aria-hidden="true" hidden></div>
+  <div id="nx-guide-card">
+    <div id="nx-guide-step"></div>
+    <progress id="nx-guide-progress" aria-label="Tutorial progress"></progress>
+    <h2 id="nx-guide-title"></h2>
+    <p id="nx-guide-copy"></p>
+    <div class="nx-guide-actions">
+      <button id="nx-guide-skip" type="button">Skip tutorial</button>
+      <button id="nx-guide-back" type="button">Back</button>
+      <button id="nx-guide-next" class="primary" type="button" autofocus>Next</button>
+    </div>
+  </div>
+</dialog>
+<script id="nx-guide-script">
+const nexoraGuide = (() => {
+  const statusKey = 'nexora_rng_tutorial_v1';
+  const steps = [
+    { target: '#roll', title: 'Roll for auras', copy: 'Press Roll or Space to discover a random aura and earn Stardust. A higher 1-in-X number means a rarer find. Auto Roll unlocks after 10 rolls.' },
+    { tab: 'collection', title: 'Explore your collection', copy: 'Your finds appear here automatically. Search or filter them, equip an aura, or favourite it to protect your last copy. Duplicates can be spent on recipes.' },
+    { drawer: true, target: '#nexMenuDrawer .nex-drawer-head', title: 'Find your way around', copy: 'Open the ☰ menu in the roll area to jump between game sections. Collection and Biomes also have shortcuts beside Roll.' },
+    { tab: 'biomes', title: 'Travel to new biomes', copy: 'More biomes unlock as your total rolls rise. Each biome has its own look, luck multiplier and relic. Pick an unlocked biome to travel.' },
+    { tab: 'crafting', target: '.materials-section h2', title: 'Gather biome relics', copy: 'Rolling can drop your current biome’s relic alongside your aura. The Biome Relics section tracks your materials for recipes, fusion and ascension.' },
+    { tab: 'quests', title: 'Complete and claim quests', copy: 'Check the hourly, daily and weekly goals. Play with the game open to make progress, then claim the Stardust reward before the quest period resets.' },
+    { tab: 'shop', title: 'Spend your Stardust', copy: 'Buy Luck Charms for permanent luck, brew a Lucky Elixir for a timed boost, or browse the Starlight Exchange for more upgrades.' },
+    { tab: 'gear', title: 'Forge and equip gear', copy: 'Check each gauntlet’s costs and bonuses. Forge one when you have the ingredients and equip it for better luck or Stardust gains. One gauntlet can be equipped at a time.' },
+    { tab: 'crafting', target: '#qolRecipeFilters', title: 'Craft boosts and upgrades', copy: 'Trade ingredients for timed boosts or permanent forge upgrades. Set the recipe filter to Ready to craft to see what you can make now.' },
+    { tab: 'fusion', title: 'Fuse exclusive auras', copy: 'Spend the listed aura copies and relics to create evolved auras available through Fusion. Your fused auras go into your collection and can be equipped.' },
+    { tab: 'ascension', title: 'Unlock permanent bonuses', copy: 'Spend Stardust and relics in the Ascension Tree. Follow the node requirements across Fortune, Momentum and Prosperity to unlock lasting boosts.' },
+    { tab: 'titles', title: 'Earn and equip titles', copy: 'Check which milestones unlock titles. Equip an earned title here to display it beside the Nexora RNG header.' },
+    { tab: 'gallery', title: 'Revisit rare discoveries', copy: 'Rare finds can trigger cinematic cutscenes. Replay earned scenes or try a tier preview in the Gallery. You can switch cinematics off in Settings.' },
+    { tab: 'settings', target: '#export', title: 'Keep your progress', copy: 'Progress autosaves in this browser. Use Export Save for a backup and Import Save to restore it. To see this guide again, choose Replay tutorial in Settings.' }
+  ];
+
+  const dialog = $('nx-guide');
+  const card = $('nx-guide-card');
+  const ring = $('nx-guide-ring');
+  const next = $('nx-guide-next');
+  const back = $('nx-guide-back');
+  const drawer = $('nexMenuDrawer');
+  const paneScroller = document.querySelector('.game-tab-content');
+  let stepIndex = 0;
+  let target;
+  let originalView;
+  let firstRun = false;
+
+  function setDrawer(open) {
+    if (drawer.classList.contains('is-open') !== open) {
+      $(open ? 'nexMenuToggle' : 'nexMenuClose').click();
+    }
+  }
+
+  function positionGuide() {
+    if (!dialog.open || !target) return;
+    const bounds = target.getBoundingClientRect();
+    const container = paneScroller.contains(target) ? paneScroller.getBoundingClientRect() : null;
+    const top = Math.max(2, bounds.top - 5, container?.top ?? 0);
+    const bottom = Math.min(dialog.clientHeight - 2, bounds.bottom + 5, container?.bottom ?? dialog.clientHeight);
+    const left = Math.max(2, bounds.left - 5);
+    const right = Math.min(dialog.clientWidth - 2, bounds.right + 5);
+    ring.hidden = bottom <= top || right <= left;
+    ring.style.cssText = ring.hidden ? '' : `top:${top}px;left:${left}px;width:${right-left}px;height:${bottom-top}px`;
+    card.dataset.placement = (top + bottom) / 2 > dialog.clientHeight / 2 ? 'top' : 'bottom';
+  }
+
+  function renderStep() {
+    const step = steps[stepIndex];
+    setDrawer(Boolean(step.drawer));
+    if (step.tab) document.querySelector(`[data-tab="${step.tab}"]`).click();
+    target = document.querySelector(step.target || `#tab-${step.tab} h2`);
+    target?.scrollIntoView({ block:'center', inline:'nearest', behavior:'instant' });
+    $('nx-guide-step').textContent = `Nexora tutorial · ${stepIndex + 1} of ${steps.length}`;
+    $('nx-guide-progress').value = stepIndex + 1;
+    $('nx-guide-title').textContent = step.title;
+    $('nx-guide-copy').textContent = step.copy;
+    back.disabled = stepIndex === 0;
+    next.textContent = stepIndex === steps.length - 1 ? 'Finish' : 'Next';
+    if (!dialog.open) dialog.showModal();
+    next.focus({ preventScroll:true });
+    positionGuide();
+  }
+
+  function start(isFirstRun) {
+    if (!nexoraActiveTab || dialog.open) return;
+    originalView = {
+      tab: document.querySelector('[data-tab].active')?.dataset.tab,
+      drawerOpen: drawer.classList.contains('is-open'),
+      pageX: window.scrollX,
+      pageY: window.scrollY,
+      paneY: paneScroller.scrollTop,
+      focus: document.activeElement
+    };
+    firstRun = isFirstRun;
+    stepIndex = 0;
+    $('nx-guide-progress').max = steps.length;
+    document.documentElement.classList.add('nx-guide-active');
+    renderStep();
+  }
+
+  function finish(outcome) {
+    if (!dialog.open) return;
+    if (firstRun && outcome && nexoraActiveTab) {
+      try { localStorage.setItem(statusKey, outcome); }
+      catch { toast('This browser could not remember your tutorial choice.'); }
+    }
+    dialog.close();
+    if (originalView.tab) document.querySelector(`[data-tab="${originalView.tab}"]`).click();
+    setDrawer(originalView.drawerOpen);
+    paneScroller.scrollTop = originalView.paneY;
+    window.scrollTo({ left:originalView.pageX, top:originalView.pageY, behavior:'instant' });
+    originalView.focus?.focus({ preventScroll:true });
+    document.documentElement.classList.remove('nx-guide-active');
+    target = null;
+  }
+
+  next.onclick = () => {
+    if (stepIndex === steps.length - 1) finish('completed');
+    else { stepIndex++; renderStep(); }
+  };
+  back.onclick = () => { stepIndex--; renderStep(); };
+  $('nx-guide-skip').onclick = () => finish('skipped');
+  dialog.addEventListener('cancel', event => { event.preventDefault(); finish('skipped'); });
+  // Keep the game's Space shortcut from rolling while the guide has focus.
+  dialog.addEventListener('keydown', event => event.stopPropagation());
+  $('nx-guide-replay').onclick = () => start(false);
+  window.addEventListener('resize', () => {
+    if (!dialog.open) return;
+    target?.scrollIntoView({ block:'center', inline:'nearest', behavior:'instant' });
+    positionGuide();
+  });
+  window.addEventListener('scroll', positionGuide, true);
+
+  return {
+    onActiveTab(saved) {
+      try {
+        const status = localStorage.getItem(statusKey);
+        if (status === 'pending' || (status === null && saved === null)) {
+          localStorage.setItem(statusKey, 'pending');
+          start(true);
+        }
+      } catch {
+        // Storage failure must never interrupt loading the game.
+      }
+    },
+    onInactiveTab() { finish(); }
+  };
+})();
+</script>
+</body></html>
